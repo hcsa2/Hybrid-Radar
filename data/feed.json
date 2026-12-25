@@ -1,6 +1,40 @@
 {
-  "generated_at": "2026-12-24 17:33 UTC",
+  "generated_at": "2026-12-25 17:29 UTC",
   "stories": [
+    {
+      "id": "625ba8dea273d4",
+      "cat": "Opportunity",
+      "title": "AI could transform Canadian startups in 2027, but six financial warning signs threaten their survival - Digital Journal",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 5,
+      "region": "Canada / Quebec",
+      "origin_region": "Canada / Quebec",
+      "na_impact": 5,
+      "na_impact_reason": "Canadian enterprise / public-sector relevance",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T22:26:30+00:00",
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVNVOUJpZ1BpYkxxT3QxT0h0ZDVxS3RnX0JiY0FFb0xQX1FVRWNWWjJxM1A0QzJGOFREZGo1bkFyOWhmeTl3eHUweTBJS0hlY0NGOHJwUkNERjVJNDM1Wm9laUVxa3pNUmdmamZxeWZjbFpMWEhGTXNlSlF5aTF0cG5lVzZaN21xSm5tejZHRjR3SlBnVzVmT2dqcktUbzNYSXM2NGVwOUZ1ZzhWRExRaDl5RlNWMW45dHVhU3hiMHlaVUFEQmdKNTUyWnpmSzlod095bDR0VQ?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Third-party source accessible",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": "2026-12-25T17:29:54.075156+00:00",
+        "evidence": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVNVOUJpZ1BpYkxxT3QxT0h0ZDVxS3RnX0JiY0FFb0xQX1FVRWNWWjJxM1A0QzJGOFREZGo1bkFyOWhmeTl3eHUweTBJS0hlY0NGOHJwUkNERjVJNDM1Wm9laUVxa3pNUmdmamZxeWZjbFpMWEhGTXNlSlF5aTF0cG5lVzZaN21xSm5tejZHRjR3SlBnVzVmT2dqcktUbzNYSXM2NGVwOUZ1ZzhWRExRaDl5RlNWMW45dHVhU3hiMHlaVUFEQmdKNTUyWnpmSzlod095bDR0VQ?oc=5",
+            "kind": "RSS discovery"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVNVOUJpZ1BpYkxxT3QxT0h0ZDVxS3RnX0JiY0FFb0xQX1FVRWNWWjJxM1A0QzJGOFREZGo1bkFyOWhmeTl3eHUweTBJS0hlY0NGOHJwUkNERjVJNDM1Wm9laUVxa3pNUmdmamZxeWZjbFpMWEhGTXNlSlF5aTF0cG5lVzZaN21xSm5tejZHRjR3SlBnVzVmT2dqcktUbzNYSXM2NGVwOUZ1ZzhWRExRaDl5RlNWMW45dHVhU3hiMHlaVUFEQmdKNTUyWnpmSzlod095bDR0VQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "kind": "Accessible source"
+          }
+        ],
+        "note": "Article accessible; independent corroboration not established."
+      }
+    },
     {
       "id": "0605d0dedd7894",
       "cat": "Competitive",
@@ -21,7 +55,7 @@
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:42.825224+00:00",
+        "checked_at": "2026-12-25T17:29:54.187277+00:00",
         "evidence": [
           {
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnMyaTI0eG91S2t4ODlxUEZtMVNSeXNKTWgyRzB1QnRDczRwOGNKSVdvZUxpZERLS2RJOTJac3VHZlRWbDdaT2RoSTVNaHBEWGhCejl1VlhLV0ZWNEk0ejFodk9yVUdxa0l5Z2V1YWNMeWs4dVBKd0Z2WUdWLTNxNnFxTGt6OXFzVWZsSjItVFh2Z2RVcnJkbnJibnZMTE1G?oc=5",
@@ -55,7 +89,7 @@
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:43.063949+00:00",
+        "checked_at": "2026-12-25T17:29:54.268112+00:00",
         "evidence": [
           {
             "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUXd5QlhWc2s5YVJkNE8xQlFIVnB1NjcycnJuTEFoVDBJT3h3WW5DN1N5Y05oLXZBZFJydXJBNGJodFZjRHAxQW9QNUl1enBGX25hNkEzU1RMa0FPa1d1QmF6MHlpUndlWUlfX0hybVV0bnFJYVlqSU14Q0tjVVRmNVNfY0NETGtGcVhhTWc3REU1eHpLcEpkcGVrWktOUW5qZDFlNXBQSndfM3RUVXJOZkpmYUNfa1l2OWRTYVBobzlBeDJGVGhRUmdxWGJ4SU9TRXB4cjhUX0V5QUNiMS01bGdYbER2N1JKSkhUZHNQOEd4QkNuUHlJRTNVR1LSAYICQVVfeXFMUGhlUGZ3dHhib0IzWkpSWkNHcDctbVNYTmwxZ2VGVmlUSVlTbHJ5Y25fYUFmaV9rdEs3WnpEcVpIUVV2N0llSm5jblQ4Nk4td19DNEtaTWlsYWZRVW83Z0k3TUxyRXFERnQ0emozOTNHWUtBQmJtZ0RzamJZSl8zNXNENmxjS3NhRFJ4TjVSc1lrZlliNFVlaG0zTGc2Vm1yS3dma0F4ODhvWjRpYWtaWVpUUWJvUlliNHBoOEtXWkhCRmNST0N2MkNwR3RMeHRqQWtpbkJPc3dmbURwOW9qWUt2WGhhRjJWdUY5NVVzVmljbEptMnN2MFlzdEgwbEtUcWZB?oc=5",
@@ -63,6 +97,40 @@
           },
           {
             "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUXd5QlhWc2s5YVJkNE8xQlFIVnB1NjcycnJuTEFoVDBJT3h3WW5DN1N5Y05oLXZBZFJydXJBNGJodFZjRHAxQW9QNUl1enBGX25hNkEzU1RMa0FPa1d1QmF6MHlpUndlWUlfX0hybVV0bnFJYVlqSU14Q0tjVVRmNVNfY0NETGtGcVhhTWc3REU1eHpLcEpkcGVrWktOUW5qZDFlNXBQSndfM3RUVXJOZkpmYUNfa1l2OWRTYVBobzlBeDJGVGhRUmdxWGJ4SU9TRXB4cjhUX0V5QUNiMS01bGdYbER2N1JKSkhUZHNQOEd4QkNuUHlJRTNVR1LSAYICQVVfeXFMUGhlUGZ3dHhib0IzWkpSWkNHcDctbVNYTmwxZ2VGVmlUSVlTbHJ5Y25fYUFmaV9rdEs3WnpEcVpIUVV2N0llSm5jblQ4Nk4td19DNEtaTWlsYWZRVW83Z0k3TUxyRXFERnQ0emozOTNHWUtBQmJtZ0RzamJZSl8zNXNENmxjS3NhRFJ4TjVSc1lrZlliNFVlaG0zTGc2Vm1yS3dma0F4ODhvWjRpYWtaWVpUUWJvUlliNHBoOEtXWkhCRmNST0N2MkNwR3RMeHRqQWtpbkJPc3dmbURwOW9qWUt2WGhhRjJWdUY5NVVzVmljbEptMnN2MFlzdEgwbEtUcWZB?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "kind": "Accessible source"
+          }
+        ],
+        "note": "Article accessible; independent corroboration not established."
+      }
+    },
+    {
+      "id": "296014bf1f221c",
+      "cat": "Opportunity",
+      "title": "Robo.ai Inc. (AIIO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 5,
+      "region": "Canada / Quebec",
+      "origin_region": "Canada / Quebec",
+      "na_impact": 5,
+      "na_impact_reason": "Canadian enterprise / public-sector relevance",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T21:54:17+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbWtKeXA4czQ1YkVMSXVZQ1ZORG5GYmJxX1huWkpveWpvRE05VDFMS0hLaWwyZ29mUkNDWll5TTFqT0JaTzBZZkgtZjRkS3lnc0E?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Third-party source accessible",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": "2026-12-25T17:29:54.355929+00:00",
+        "evidence": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbWtKeXA4czQ1YkVMSXVZQ1ZORG5GYmJxX1huWkpveWpvRE05VDFMS0hLaWwyZ29mUkNDWll5TTFqT0JaTzBZZkgtZjRkS3lnc0E?oc=5",
+            "kind": "RSS discovery"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbWtKeXA4czQ1YkVMSXVZQ1ZORG5GYmJxX1huWkpveWpvRE05VDFMS0hLaWwyZ29mUkNDWll5TTFqT0JaTzBZZkgtZjRkS3lnc0E?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
@@ -89,7 +157,7 @@
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:43.185154+00:00",
+        "checked_at": "2026-12-25T17:29:54.462821+00:00",
         "evidence": [
           {
             "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0N3QWZUWXZYZDFKaDhfdFFBbnQ0eEdnX0hOajNTV2IwYkdvc1luTGxLOXctYXFiUnhvSEVtTXhnWUMxMVRJeTdqLWV3ejA1U2dPYlY3MktqaHhlcE1rdU1keHAwRU1wcERwRWNGcl85aUZRMGh3b0pmdXpKaHdGRUJkZ3p3Xzk0R3RNMFRJU1JubzdaTnpMOFhR?oc=5",
@@ -97,40 +165,6 @@
           },
           {
             "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0N3QWZUWXZYZDFKaDhfdFFBbnQ0eEdnX0hOajNTV2IwYkdvc1luTGxLOXctYXFiUnhvSEVtTXhnWUMxMVRJeTdqLWV3ejA1U2dPYlY3MktqaHhlcE1rdU1keHAwRU1wcERwRWNGcl85aUZRMGh3b0pmdXpKaHdGRUJkZ3p3Xzk0R3RNMFRJU1JubzdaTnpMOFhR?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "kind": "Accessible source"
-          }
-        ],
-        "note": "Article accessible; independent corroboration not established."
-      }
-    },
-    {
-      "id": "296014bf1f221c",
-      "cat": "Opportunity",
-      "title": "Robo.ai Inc. (AIIO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 5,
-      "region": "Canada / Quebec",
-      "origin_region": "Canada / Quebec",
-      "na_impact": 5,
-      "na_impact_reason": "Canadian enterprise / public-sector relevance",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T15:24:15+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbWtKeXA4czQ1YkVMSXVZQ1ZORG5GYmJxX1huWkpveWpvRE05VDFMS0hLaWwyZ29mUkNDWll5TTFqT0JaTzBZZkgtZjRkS3lnc0E?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Third-party source accessible",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:43.344411+00:00",
-        "evidence": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbWtKeXA4czQ1YkVMSXVZQ1ZORG5GYmJxX1huWkpveWpvRE05VDFMS0hLaWwyZ29mUkNDWll5TTFqT0JaTzBZZkgtZjRkS3lnc0E?oc=5",
-            "kind": "RSS discovery"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbWtKeXA4czQ1YkVMSXVZQ1ZORG5GYmJxX1huWkpveWpvRE05VDFMS0hLaWwyZ29mUkNDWll5TTFqT0JaTzBZZkgtZjRkS3lnc0E?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
@@ -157,7 +191,7 @@
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:43.460424+00:00",
+        "checked_at": "2026-12-25T17:29:54.565649+00:00",
         "evidence": [
           {
             "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkVhZjFUQkxTVU40ZDlXTUJ0MnNmejVKaWNfaXU5UlRRRUYwUFhEYUpUOTQwNE9FOVhRY09zMnI1Z3owOEYtU0J3bVFTaUlnSVNyd1BWeUFDUUdDRVlja0tjby1jb1dKMDhBZ3kxM3k0TmFORklyUTNLZnpfWHZzb3k3Yjg0d1dfeGdTOUVUd3JXYUJ4cEF1WFFnMDVJTFp5OXdSZm1BM1AyUVoxemxZYjk3QWxKYm5QNWxlcEVwY25wZ1RXemZV?oc=5",
@@ -191,7 +225,7 @@
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:43.589366+00:00",
+        "checked_at": "2026-12-25T17:29:54.644560+00:00",
         "evidence": [
           {
             "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5X3Z1TE1jZkN3X281QnJVZWpqWUQ1empuWWlvNGJFbzN1VGp5NjY2MGE0UGdnOE1LSlpITElBNEF1X3EyNXk4NmNjVjYtWURFWDJnM3owbU1OVm8?oc=5",
@@ -225,7 +259,7 @@
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:43.727131+00:00",
+        "checked_at": "2026-12-25T17:29:54.730730+00:00",
         "evidence": [
           {
             "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0tkRDYyRDI1MTFRaVBpcDNiSGs2bE9SaHhVWkJiR2pPNnBRdHNoSFdCVm1CcUZiNEl2ZC1OSkpJeWVNVlg1WUgyWEc4Ym5hNnctU1hwdkFaWjQ3X3lHc2YwWHdmeE5tSU5ESGJhc3ZSTVRmR1VPSnRpaVVndzFXSC1MX0tPdGVBWVpIMWk4NFVGYXlXc2VCX1pIVkczUXJHWWZFLWIxZFpEdw?oc=5",
@@ -240,9 +274,9 @@
       }
     },
     {
-      "id": "c37940fd9d26f0",
+      "id": "861dc2d862cdbd",
       "cat": "Partners",
-      "title": "KSA Business: Mindware named HPE distributor in Saudi Arabia - Gulf Daily News (Bahrain)",
+      "title": "Mindware and HPE join forces to accelerate enterprise technology transformation in Saudi Arabia - Zawya",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 5,
@@ -251,22 +285,22 @@
       "na_impact": 5,
       "na_impact_reason": "Direct HPE portfolio or partner relevance",
       "date": "2026-12-21",
-      "published_at": "2026-12-21T17:26:02+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GVWduS2hQVTNwSW9BUFFlZm41TTZCcFZPVE9YRDdOQ0xEMkdMM2FNMjViVE5zU2tTak5fZXpxd2Q2bENXZlJHeXM1MmZXZElILVhF?oc=5",
+      "published_at": "2026-12-21T09:59:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVlY4N0k4UHpYUnJiQ3g1YkxmZVdNTndyVnBSOWthLXk3ZmFERS1ILURHVE54a0Y3aXNFTGN5S0ZjYURNdm8xQnFUSFc5bC1GU2JZUnpzQXh1UmU1dDFBLTZ6R3c5bzBlRFJCWFBiaW5rTjFmUFhPNmNaX0xCSXJLNnFsakhsUkpZVERnbUlpeE00Y3Z0clQtcFc2OU1HTGJuYTlzN0c1SkNYTnl3TzRaUlZLemZ1NktCRmxEWmxndWljTlU3THdPMW9BZGN0Wk91SkpVcG4zVzBPOHducF9lcHhCMVRRTF9qRTJDRl9n?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:43.850655+00:00",
+        "checked_at": "2026-12-25T17:29:54.817469+00:00",
         "evidence": [
           {
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GVWduS2hQVTNwSW9BUFFlZm41TTZCcFZPVE9YRDdOQ0xEMkdMM2FNMjViVE5zU2tTak5fZXpxd2Q2bENXZlJHeXM1MmZXZElILVhF?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVlY4N0k4UHpYUnJiQ3g1YkxmZVdNTndyVnBSOWthLXk3ZmFERS1ILURHVE54a0Y3aXNFTGN5S0ZjYURNdm8xQnFUSFc5bC1GU2JZUnpzQXh1UmU1dDFBLTZ6R3c5bzBlRFJCWFBiaW5rTjFmUFhPNmNaX0xCSXJLNnFsakhsUkpZVERnbUlpeE00Y3Z0clQtcFc2OU1HTGJuYTlzN0c1SkNYTnl3TzRaUlZLemZ1NktCRmxEWmxndWljTlU3THdPMW9BZGN0Wk91SkpVcG4zVzBPOHducF9lcHhCMVRRTF9qRTJDRl9n?oc=5",
             "kind": "RSS discovery"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GVWduS2hQVTNwSW9BUFFlZm41TTZCcFZPVE9YRDdOQ0xEMkdMM2FNMjViVE5zU2tTak5fZXpxd2Q2bENXZlJHeXM1MmZXZElILVhF?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVlY4N0k4UHpYUnJiQ3g1YkxmZVdNTndyVnBSOWthLXk3ZmFERS1ILURHVE54a0Y3aXNFTGN5S0ZjYURNdm8xQnFUSFc5bC1GU2JZUnpzQXh1UmU1dDFBLTZ6R3c5bzBlRFJCWFBiaW5rTjFmUFhPNmNaX0xCSXJLNnFsakhsUkpZVERnbUlpeE00Y3Z0clQtcFc2OU1HTGJuYTlzN0c1SkNYTnl3TzRaUlZLemZ1NktCRmxEWmxndWljTlU3THdPMW9BZGN0Wk91SkpVcG4zVzBPOHducF9lcHhCMVRRTF9qRTJDRl9n?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
@@ -293,7 +327,7 @@
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:43.985515+00:00",
+        "checked_at": "2026-12-25T17:29:54.939323+00:00",
         "evidence": [
           {
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGJCakFQSmxaR3NCVGhOeGpNV3A3QmFjN2lJMHNPbUkxOTdMcmNEa3oyY283RTNScmtDVHlhWFZ6ZVBRUW5FbjZ3NG5EWHYzQXgtQkdCajlvZWFURVY0WnF4ajRxV2lPcFJ0Y2RwMVRWYnVtT3BqREo2VUVhMW5jeEdDcWo4LTdZOVRzdFpudGNwdVcyWUNBb0NPYVpJZXlH?oc=5",
@@ -327,7 +361,7 @@
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:44.128433+00:00",
+        "checked_at": "2026-12-25T17:29:55.015558+00:00",
         "evidence": [
           {
             "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOERqQzVYSHdvcXQ2MFRxRmk4Z0VKSmE1Yi0tUEM0QzI5aFEtLVdVdkFwcEFKTl9UZEcyNEtBMVpGc1E1MVdESXloMkxTcDJKc2pXY096VllEbHB6YVhqQXBySEQtRVJnMXlQX0xwSlpQUUt0SFhsVkduVVJDZzlQMVN1VEhyTEpPQUFWRDNnZV93dEVjSzJwMnJvRVhzbjJQR0tZSjlxdXZQVHpFMzdad1JBMTZlUmxlU0FIZ1RQV0FQakRBT3B2cXcxYktxVFJqYVFhMF95VzE3dThxUGVqN3NqTk1WMWgtSWlQaGFwb3BTZzNQUXpUc0twdlV2MjFtbGlOV1lTRzNidw?oc=5",
@@ -342,33 +376,33 @@
       }
     },
     {
-      "id": "ce0162679e9b78",
-      "cat": "Partners",
-      "title": "‘That does not mean this will come at the expense of existing partners,’ says HPE’s Mottram as GSIs join Partner Ready Vantage - CRN Asia",
+      "id": "1a77cff27c2ddd",
+      "cat": "Open Models",
+      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 5,
+      "score": 4,
       "region": "Unconfirmed / global",
       "origin_region": "Unconfirmed / global",
-      "na_impact": 5,
-      "na_impact_reason": "Direct HPE portfolio or partner relevance",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T02:21:39+00:00",
-      "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa3dLWDhEU0E3YUFIS1lfal8weVNsbzMxXzNJdU44QkpFYnlPazhHMzZ1aTVqd2FyWkxzQnBUeThHbmJrbHY1RldJMG1DSzJ6ZWViWm9NOE5UTGgtbURfQXJ2bExCUDhuak51bzBGNDVkdXlNY05ibkRhSWthaWRiQ0xxZ3dkSXBxVUtEMTVPZ1lKZjZERGNhX1l6R01wYlJBZk9aZzdTNHhCOElHOFRkQ1NWdHdwN1FSc3FaZ0YzTGtacEhfaFRpbnJ1a0RDU0oyS2UwOTh2Y2NlT3c2WEEtVnAxYUdfYmxrUXhMVXZFQ215Zw?oc=5",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T16:09:50+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:44.249748+00:00",
+        "checked_at": "2026-12-25T17:29:55.092645+00:00",
         "evidence": [
           {
-            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa3dLWDhEU0E3YUFIS1lfal8weVNsbzMxXzNJdU44QkpFYnlPazhHMzZ1aTVqd2FyWkxzQnBUeThHbmJrbHY1RldJMG1DSzJ6ZWViWm9NOE5UTGgtbURfQXJ2bExCUDhuak51bzBGNDVkdXlNY05ibkRhSWthaWRiQ0xxZ3dkSXBxVUtEMTVPZ1lKZjZERGNhX1l6R01wYlJBZk9aZzdTNHhCOElHOFRkQ1NWdHdwN1FSc3FaZ0YzTGtacEhfaFRpbnJ1a0RDU0oyS2UwOTh2Y2NlT3c2WEEtVnAxYUdfYmxrUXhMVXZFQ215Zw?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
             "kind": "RSS discovery"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa3dLWDhEU0E3YUFIS1lfal8weVNsbzMxXzNJdU44QkpFYnlPazhHMzZ1aTVqd2FyWkxzQnBUeThHbmJrbHY1RldJMG1DSzJ6ZWViWm9NOE5UTGgtbURfQXJ2bExCUDhuak51bzBGNDVkdXlNY05ibkRhSWthaWRiQ0xxZ3dkSXBxVUtEMTVPZ1lKZjZERGNhX1l6R01wYlJBZk9aZzdTNHhCOElHOFRkQ1NWdHdwN1FSc3FaZ0YzTGtacEhfaFRpbnJ1a0RDU0oyS2UwOTh2Y2NlT3c2WEEtVnAxYUdfYmxrUXhMVXZFQ215Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
@@ -376,37 +410,130 @@
       }
     },
     {
-      "id": "afb44bd3c54da1",
-      "cat": "Partners",
-      "title": "HPE’s Jeremiah Jenson On ‘Phenomenal’ VM Essentials Opportunity, HPE-Juniper ‘Acceleration’ And Why HPE Channel Investment Is ‘Going Up’ - www.crn.com",
+      "id": "0e81a0060b147f",
+      "cat": "AI Dev Tools",
+      "title": "Codex vs Claude Code: 2 Default Models Swapped in 10 Days - shattered.io",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 5,
+      "score": 4,
       "region": "Unconfirmed / global",
       "origin_region": "Unconfirmed / global",
-      "na_impact": 5,
-      "na_impact_reason": "Direct HPE portfolio or partner relevance",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T23:58:19+00:00",
-      "source": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSWlqWWQ1YlpQai1hekZHY3pWMm0xOW1hemhSV2JfTzhfaGxwMGlkYWpwX1hMMmdzeVhGRXVpVzJKUFVYdTgydUN3Y2R4eVFDM0s0VEtVRHdRaHJsdlhsMFdpT09YN1FGSzVqbE1oOW52dXlzc2RqV2Nzd2o5aGs1ejFhellWcm1zd01YOE1lUFhTazktWWh6clRyTTRoU3ptcHNFcFdBLVk1YlVXelh5THdMMG0waXNYU0RaYTlCR0VFMmdseHV3SE5LeFhfYV9XNmF1TVA1VldZblU4aHIySmxyYzAyckdoWTdPVXlTVTVDTngyVXRudTBQZVpfblZjd0VzUlBrNWFnSkgzRUE?oc=5",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T15:18:35+00:00",
+      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkdVZHpXbF9UMzI0M21hLXFXa1JXeF9ZR0s5bmNIVU5MZC1CMU1VLXpHZFg2MVNqU09HMklDNjgtX21ITkJYU2twM2tfdmEwY21leG01S2tHa0J5TWFYcTVYVTBDd1Vpd1k2ejZpTTlXRlk5ZDZJc01oVEtaM3BYWnllVUFrS1VzUENvZnZJOVpxNWJoaTBR?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:44.359180+00:00",
+        "checked_at": "2026-12-25T17:29:55.174165+00:00",
         "evidence": [
           {
-            "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSWlqWWQ1YlpQai1hekZHY3pWMm0xOW1hemhSV2JfTzhfaGxwMGlkYWpwX1hMMmdzeVhGRXVpVzJKUFVYdTgydUN3Y2R4eVFDM0s0VEtVRHdRaHJsdlhsMFdpT09YN1FGSzVqbE1oOW52dXlzc2RqV2Nzd2o5aGs1ejFhellWcm1zd01YOE1lUFhTazktWWh6clRyTTRoU3ptcHNFcFdBLVk1YlVXelh5THdMMG0waXNYU0RaYTlCR0VFMmdseHV3SE5LeFhfYV9XNmF1TVA1VldZblU4aHIySmxyYzAyckdoWTdPVXlTVTVDTngyVXRudTBQZVpfblZjd0VzUlBrNWFnSkgzRUE?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkdVZHpXbF9UMzI0M21hLXFXa1JXeF9ZR0s5bmNIVU5MZC1CMU1VLXpHZFg2MVNqU09HMklDNjgtX21ITkJYU2twM2tfdmEwY21leG01S2tHa0J5TWFYcTVYVTBDd1Vpd1k2ejZpTTlXRlk5ZDZJc01oVEtaM3BYWnllVUFrS1VzUENvZnZJOVpxNWJoaTBR?oc=5",
             "kind": "RSS discovery"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSWlqWWQ1YlpQai1hekZHY3pWMm0xOW1hemhSV2JfTzhfaGxwMGlkYWpwX1hMMmdzeVhGRXVpVzJKUFVYdTgydUN3Y2R4eVFDM0s0VEtVRHdRaHJsdlhsMFdpT09YN1FGSzVqbE1oOW52dXlzc2RqV2Nzd2o5aGs1ejFhellWcm1zd01YOE1lUFhTazktWWh6clRyTTRoU3ptcHNFcFdBLVk1YlVXelh5THdMMG0waXNYU0RaYTlCR0VFMmdseHV3SE5LeFhfYV9XNmF1TVA1VldZblU4aHIySmxyYzAyckdoWTdPVXlTVTVDTngyVXRudTBQZVpfblZjd0VzUlBrNWFnSkgzRUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkdVZHpXbF9UMzI0M21hLXFXa1JXeF9ZR0s5bmNIVU5MZC1CMU1VLXpHZFg2MVNqU09HMklDNjgtX21ITkJYU2twM2tfdmEwY21leG01S2tHa0J5TWFYcTVYVTBDd1Vpd1k2ejZpTTlXRlk5ZDZJc01oVEtaM3BYWnllVUFrS1VzUENvZnZJOVpxNWJoaTBR?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
         "note": "Article accessible; independent corroboration not established."
+      }
+    },
+    {
+      "id": "e2a6fc7a27bc9c",
+      "cat": "AI Dev Tools",
+      "title": "Gemini Helium's 50 on Coding Agent Index: 2.6x Cheaper - OrcaRouter",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T09:27:24+00:00",
+      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zUVBvSkdadlg3dXN4cUFxUi15dk90Z1F6YVFmeUpQVndZQWtfSm1zbFFiOVR0elNnaTJGclRDME5XRXp3azk4QlA4aDJQODIxZDFUNFczVGpyTVJ4TWN1WGgtUXYweDA4MU9QY2MwR1U?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Third-party source accessible",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": "2026-12-25T17:29:55.262567+00:00",
+        "evidence": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zUVBvSkdadlg3dXN4cUFxUi15dk90Z1F6YVFmeUpQVndZQWtfSm1zbFFiOVR0elNnaTJGclRDME5XRXp3azk4QlA4aDJQODIxZDFUNFczVGpyTVJ4TWN1WGgtUXYweDA4MU9QY2MwR1U?oc=5",
+            "kind": "RSS discovery"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zUVBvSkdadlg3dXN4cUFxUi15dk90Z1F6YVFmeUpQVndZQWtfSm1zbFFiOVR0elNnaTJGclRDME5XRXp3azk4QlA4aDJQODIxZDFUNFczVGpyTVJ4TWN1WGgtUXYweDA4MU9QY2MwR1U?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "kind": "Accessible source"
+          }
+        ],
+        "note": "Article accessible; independent corroboration not established."
+      }
+    },
+    {
+      "id": "a98b58bc7fc755",
+      "cat": "Frontier AI",
+      "title": "Gemini Helium vs Grok 4.8: Grok har inget modell-ID ännu - OrcaRouter",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T09:21:54+00:00",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2MlZNVFJFVXZNaXVkMnNfSE5oV0tPYnMxQ0QxekVQQ2VXQUU4bVp3U1phS0U3SjZjRUozaGZlUmM0MkNEa1hYLXBnb0gzUFFRSWFSV2lEZTVOZXlSR0dLaWt4V3lEa1U5ZDU0?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Third-party source accessible",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": "2026-12-25T17:29:55.344168+00:00",
+        "evidence": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2MlZNVFJFVXZNaXVkMnNfSE5oV0tPYnMxQ0QxekVQQ2VXQUU4bVp3U1phS0U3SjZjRUozaGZlUmM0MkNEa1hYLXBnb0gzUFFRSWFSV2lEZTVOZXlSR0dLaWt4V3lEa1U5ZDU0?oc=5",
+            "kind": "RSS discovery"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2MlZNVFJFVXZNaXVkMnNfSE5oV0tPYnMxQ0QxekVQQ2VXQUU4bVp3U1phS0U3SjZjRUozaGZlUmM0MkNEa1hYLXBnb0gzUFFRSWFSV2lEZTVOZXlSR0dLaWt4V3lEa1U5ZDU0?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "kind": "Accessible source"
+          }
+        ],
+        "note": "Article accessible; independent corroboration not established."
+      }
+    },
+    {
+      "id": "2f223cecd7d0b9",
+      "cat": "Opportunity",
+      "title": "AI-powered cyberattacks could cause greater damage in 2027, cybersecurity experts warn - Cryptopolitan",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "North American enterprise infrastructure relevance",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:19:52+00:00",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPelJhQUZOWkx3QllQdThPX1cwU1AyYkEtODV1dDlXMkFxV2xqNUtYa25pemRIVGdodU15S1ltWEhuSUJLMzk4WWtFa0RIWlRNRzFmVVhNeE51cm1VWVY5TGVXS0VhMWZ4LVlLcWNkc3p5elZnS2VjQnF2dXBVWkc2U0w1OVBrS0hhenJGUnJQc2xkZF9LVmI4bEFBaTdYUktvMzNFWVdHZEFVUGRtM1pwRC1NeTJBUVU?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
       }
     },
     {
@@ -426,21 +553,12 @@
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
-        "source_status": "Third-party source accessible",
+        "source_status": "Not inspected",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:44.486199+00:00",
-        "evidence": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGU0eUNFRjRSZkR0NjJ2eGpuczN1c0tUQ0NiTERCWHRrY0JsYzZrcm5BRDNkSXpmcGZQLU16RHd5bXozNUlqd2hWa3k2NmE2WXNTT2l5YlBOV0EyMnJtdnoxR0ZfSW9iTFBGU1ZHaHFMNWFoelB1WWg2TXlfcklQcmVXR0FQS1lXRWt2MlFKX1NQZzlodFJ5X1Y2bGI1Zw?oc=5",
-            "kind": "RSS discovery"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGU0eUNFRjRSZkR0NjJ2eGpuczN1c0tUQ0NiTERCWHRrY0JsYzZrcm5BRDNkSXpmcGZQLU16RHd5bXozNUlqd2hWa3k2NmE2WXNTT2l5YlBOV0EyMnJtdnoxR0ZfSW9iTFBGU1ZHaHFMNWFoelB1WWg2TXlfcklQcmVXR0FQS1lXRWt2MlFKX1NQZzlodFJ5X1Y2bGI1Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "kind": "Accessible source"
-          }
-        ],
-        "note": "Article accessible; independent corroboration not established."
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
       }
     },
     {
@@ -460,55 +578,12 @@
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
-        "source_status": "Third-party source accessible",
+        "source_status": "Not inspected",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:44.594868+00:00",
-        "evidence": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU21xeEQ4NlM2QVRjYWdZeWpvU2FBQ1NFNzM3TWtHYUxzWVFnbWxmaFdUTHFLLU80S2k2T0hPRXVVRFZmNVhWclhVMGRGMFJSdjhkajFObklSU2RLYUhfQ1RhYnBVYTYyR0FfaUNGSFlJNW5IeHp5RVNGamVLWnNCRkxvX0Q4djV1MUFsR3ZDa1JLOEVxRENSUExOR1pQNnRnWnQxM051QXl3VC1VTVVpOTBZN1lXbkNKQ2xueXpaalpDcDRraS1ranBxQUZ4UQ?oc=5",
-            "kind": "RSS discovery"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU21xeEQ4NlM2QVRjYWdZeWpvU2FBQ1NFNzM3TWtHYUxzWVFnbWxmaFdUTHFLLU80S2k2T0hPRXVVRFZmNVhWclhVMGRGMFJSdjhkajFObklSU2RLYUhfQ1RhYnBVYTYyR0FfaUNGSFlJNW5IeHp5RVNGamVLWnNCRkxvX0Q4djV1MUFsR3ZDa1JLOEVxRENSUExOR1pQNnRnWnQxM051QXl3VC1VTVVpOTBZN1lXbkNKQ2xueXpaalpDcDRraS1ranBxQUZ4UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "kind": "Accessible source"
-          }
-        ],
-        "note": "Article accessible; independent corroboration not established."
-      }
-    },
-    {
-      "id": "f44d4ccc8e5045",
-      "cat": "Opportunity",
-      "title": "5 Best Artificial Intelligence (AI) ETFs to Buy in 2026 - The Motley Fool",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Potential North American partner / customer relevance",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T02:46:07+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYzA2Wld0QkFFTkVjZGlIQ3JfdklNNS1SeUVIb21TMFlFZTc4ejB1UWZqN3FLT2FlWVhEeW5QOFM1STZCM0kxRE9lcERjRTY4ZjlDZFNLaVNiSDVZMDhMdjEwbUQ2WG9XeUZ5M2hBeENWaENUbE5tTE1tU2tBS0x5TV9Gak8wVUlMTmlqRl85SkQzSnJmMGd0T1JaelpWS3lvVWc?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Third-party source accessible",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": "2026-12-24T17:33:44.709728+00:00",
-        "evidence": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYzA2Wld0QkFFTkVjZGlIQ3JfdklNNS1SeUVIb21TMFlFZTc4ejB1UWZqN3FLT2FlWVhEeW5QOFM1STZCM0kxRE9lcERjRTY4ZjlDZFNLaVNiSDVZMDhMdjEwbUQ2WG9XeUZ5M2hBeENWaENUbE5tTE1tU2tBS0x5TV9Gak8wVUlMTmlqRl85SkQzSnJmMGd0T1JaelpWS3lvVWc?oc=5",
-            "kind": "RSS discovery"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYzA2Wld0QkFFTkVjZGlIQ3JfdklNNS1SeUVIb21TMFlFZTc4ejB1UWZqN3FLT2FlWVhEeW5QOFM1STZCM0kxRE9lcERjRTY4ZjlDZFNLaVNiSDVZMDhMdjEwbUQ2WG9XeUZ5M2hBeENWaENUbE5tTE1tU2tBS0x5TV9Gak8wVUlMTmlqRl85SkQzSnJmMGd0T1JaelpWS3lvVWc?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "kind": "Accessible source"
-          }
-        ],
-        "note": "Article accessible; independent corroboration not established."
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
       }
     },
     {
@@ -612,6 +687,56 @@
       }
     },
     {
+      "id": "cebb1b640b445e",
+      "cat": "AI Dev Tools",
+      "title": "GPT-6.3 Astra on Codex: top-five security, same as GPT-6 Astra but nearly 5x faster with similar cost - Endor Labs",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T19:30:18+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUo3YUNIYVFZM25iSTIzLS1pbW5jcFlZR0d3a1oteDdkOFJQN2tmUXN0UXFkcGRKNy15SmhCYmlTb1hXaUltVmt5S1lTQmNfdTR4cFJGLUlsc0pqazZtdTRHZkFsREgtWlV4bzA3TnhtUEhwUDhWNE5IS3MzQk1SNGdveU5DT1ZCRmdKdFgwOWRsRGMyRXdsbFVCVUtBN3NhZnozRnhtbU1MU2hyVEVWb3k4VlRId2F6MzFsQVRzeW9rMEhIN01IZUFGRQ?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
+      "id": "41c1cfc49c9c33",
+      "cat": "AI & Cloud",
+      "title": "After Years of AI Dominance, NVIDIA, AMD and Intel Turn Their Attention Back to Supercomputing - Data Center Frontier",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "North American enterprise infrastructure relevance",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T17:41:35+00:00",
+      "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUUZIMEdGWEM5Y205RGROZm9jTlVGZFpSNF9xRFR5OVVjRTNhVlF5NEpBVG9laC1VcHhpQUk2SFZJdjBpdjhvSE9lM1pWY1l3SWRWZllkaWNUWkdDb3JVM3RDdW1QcHhqT0l6ZjhKTDZFUWdDU2RUNjFTbktQXzhiU2t5NGV4M09QU2FZanllSGpZM0l2VnBOYVNQOHp4QVZ0TFRLTmVBSFhZMkJOYjcyOVE3RFNtWGZDVUw4SzI5cEVVZzNiV2JoMlFMbTY2aGdMZ3VLZ1J6XzJmZlRZZGpLNGJidTBmTzRXSzRQVllEcnY1cHNwLVE?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
       "id": "6d29e4f74fe499",
       "cat": "Opportunity",
       "title": "Kenya, Nigeria and South Africa lose jobs as Microsoft swaps workers with artificial intelligence - The Tanzania Times",
@@ -625,31 +750,6 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23T16:07:31+00:00",
       "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX2R4aVhfYzlnalUzMVBfRHlxVDZralE4WmFXWFptSVBTUVI3WC1sOWsxT2xYUktGVmV2dldxUHg5VENnaUcwV0xVcDJ5ZVZXUEtaMmdQaVpNam1Tbzh6S3hGdGFGcklPcVpFRVVldFluMEt4TGJHTHRpZEFlRklNSl9fbmJUS3pMdkFqXzRqdUJ6U3R1d1NhNTJEajBlYVFUVUhBQklWVXhSR05vQUJ4RzJNMVhEUTQ4R2doSHZWUjM?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "5527d019de2bc8",
-      "cat": "Frontier AI",
-      "title": "AI Model Economics Index - Superpower Daily",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Cross-border AI platform or developer relevance",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T12:15:01+00:00",
-      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05aW9oNHVGZHNiRzBGZFFINVo3Y0E0RFR0TTFFMllwZnMwMGthNkgwSUJacVdyeE54Vl9oWlZBdy1lbkZubTFPREdZMk1RWWRGRHFFYklEVGZfNldCcGZGZFdnTldmaGRxSWVXcHBDMDNhWktS?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -700,6 +800,56 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23T09:56:36+00:00",
       "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWM3dDRIVG56LXpzMkItOExIcldsaUoxOXl4T0pFY1J5ckpNbWwzVlFyU203b0h5SzJUaDR2VU14V0FnNmV3aHFrU0d4SDhNRnI3SUNmLTRzN0V2WU1xd1ppUVRWOUMzRUJhSVJvM0pWTnlQUzFLWldEbHB4elN1aVRIMFZwaW52bUV4Q1RfZWMwM0RZUlBPYTZVMkdPU0tqU0x4Q0JFdWY4UQ?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
+      "id": "6a66ab0299650e",
+      "cat": "Open Models",
+      "title": "Ollama vs LM Studio vs vLLM: 4 Runtimes, $0-$500 [2026] - shattered.io",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUTBpbG50cndDeWI4bFMxTS1GeE40RjBOOUdRa0VGRjhCRVNvbERhWnMwNlFyMU54cnl4c2FvOWlEdE51OHNVcHZKanJxcjRfTDFjaDlyWnhsS3pzcEhYX2lLTmExZVFRa1NMUkNoWnNCTkFLeF9DS18zWExsQkRYVllTYWNEOEZVdXRHWkpGYw?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
+      "id": "6b74c08943b51f",
+      "cat": "AI Dev Tools",
+      "title": "AI Coding Agents Are Leaking Credentials: Cursor, Claude Code, Copilot, and MCP - GitGuardian Blog",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yb2tvM1FOMGQtLTFlbnNEc3FUeWt1Z2VkY1VyN2duZHFxeVhLZ2hLM2ZscmJNMGxvazhRWVRfODF0VlBMaHQyQTFmY1BmM0d3UGd1TlZhOEE5MUZGdG1COU42VEE2S1ZBOElfMkVqYTluMGEy?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -787,6 +937,56 @@
       }
     },
     {
+      "id": "5527d019de2bc8",
+      "cat": "Frontier AI",
+      "title": "AI Model Economics Index - Superpower Daily",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:30:21+00:00",
+      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05aW9oNHVGZHNiRzBGZFFINVo3Y0E0RFR0TTFFMllwZnMwMGthNkgwSUJacVdyeE54Vl9oWlZBdy1lbkZubTFPREdZMk1RWWRGRHFFYklEVGZfNldCcGZGZFdnTldmaGRxSWVXcHBDMDNhWktS?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
+      "id": "decaaa4f52860e",
+      "cat": "Opportunity",
+      "title": "SpaceX stock price forecast 2027: SPCX shares fall as AI spending concerns persist - Beinsure",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Potential North American partner / customer relevance",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T21:36:52+00:00",
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHlaWW5NcjdmZVRabWlpdi1UblpCZGYxU0hUNXhoTXFRVkFpR2NQMU5VM1Z2dHlXblhCV0VNRkZ6eXJOWE1sSEl2Qk5Ob3VJZS1YSUNTOHVtN0RZYXpUeHdPXzlUUXp2MlQyWUFPQmRfZkgxR1AxaEpNZFVjNWJCUTFBNTZHMlV4U1FTQUpFZjZHQnRPcXpjUnZlMmFXRjhoV1JUR0FB?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
       "id": "4198941c71ccc6",
       "cat": "Partners",
       "title": "Is Cisco – or anyone – still looking at an Extreme Networks acquisition? - SDxCentral",
@@ -862,19 +1062,19 @@
       }
     },
     {
-      "id": "93537f6f29de32",
-      "cat": "Opportunity",
-      "title": "European Central Bank Endorses Cash for Emergencies; Integrated Quantum Technologies (CSE:VEIL) Files SIFER Patent for Data Security - Yahoo Finance",
+      "id": "d894c86056459a",
+      "cat": "AI & Cloud",
+      "title": "CoreWeave Adds Wireless Intrusion Detection to Data Centers - CoreWeave",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 4,
-      "region": "Europe",
-      "origin_region": "Europe",
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
       "na_impact": 4,
-      "na_impact_reason": "Potential North American partner / customer relevance",
+      "na_impact_reason": "North American enterprise infrastructure relevance",
       "date": "2026-12-22",
-      "published_at": "2026-12-22T18:30:05+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVQyY21zeDlsS1htMzZ6anFKc2dRdUV5QWNYSlJsWXNXZlFGTzNUTDgyeHdzTFRZRS00a1hnTzJhTmxseHN1RFlvWTd6bmQzTGtVWjZxemVGRElRWGxLTEFVT29DTW92ZVFpM0ZYV1lkUEdVbHY2cjl6V1hOYVB0eHVZNzRTUW1vRmE1Z3pnWFNxdnFWLW1zclNSdDRueTFPZWc?oc=5",
+      "published_at": "2026-12-22T13:51:28+00:00",
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaV9ZVGR2RTRQYk9ySG9qdnlsX2VaeklPaUx4VEhjTUlQTldYcXNtcmF6ZGJCQnNYZTNrcmt5eFVncnpHTWhMOHhabW5IaGhONnREaUM4S1owckJHanJTeFJFQlhIelRjWm1FWFlJT3hicjR6SmQzdlhkRlQzRm5TZC1LWFJpQ3dTMVBUNTlKY09PaklUOFNHR0JaQ3V6WE1pODRmcXd3?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -887,9 +1087,9 @@
       }
     },
     {
-      "id": "d80ecc574ffb4c",
-      "cat": "AI Dev Tools",
-      "title": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer - StepSecurity",
+      "id": "5be6f816d2b27e",
+      "cat": "AI & Cloud",
+      "title": "E2E Networks Shares Gain 5% As Second Nvidia B200 GPU Cluster Goes Live - BW Businessworld",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 4,
@@ -898,8 +1098,8 @@
       "na_impact": 4,
       "na_impact_reason": "Cross-border AI platform or developer relevance",
       "date": "2026-12-22",
-      "published_at": "2026-12-22T18:04:29+00:00",
-      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORWJVMjhDNlgyajhtRFlHMkZUcGU4NzZLQ0NMRFh4RDhubnVES1I5SUZsNTh1VFUzYUEwZ1AxSVZ3VUZueEZuTU1aaEhLZTJLLTJ6TjFjck1IWFZiUVZuLTBha0RKb1RjVjZlSnNNOThnamxNQW12aWVSRG55LXVFMmhuV0tEZ2ZyT1FuMEpVeTZNeUZIQ1RvSlJqV0JzUlBXTkxQTlNhZw?oc=5",
+      "published_at": "2026-12-22T12:50:05+00:00",
+      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZU4yNEZtak9ZYWo0bS1QVkZfaUVKdFMtdXhjVmoxX2xULTBJWGtFUE0xM1NLUHprdmVkRV9JLWdMSDdlV2pUN0JCLUFuSUE4dVVCdXlzZTRGMUtSWERLZldVa05PdGpYemx0M2xYWjlGTnc5NFBKRUN2WTExN3NvcEs4SUdaX0hCZmtPUDAyam9mdWE5Tl8tVGw3NFJVcE9KUlowQVNacVFEX005MjFkY1VKSXo?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -962,6 +1162,106 @@
       }
     },
     {
+      "id": "616904d6854b8d",
+      "cat": "Opportunity",
+      "title": "What’s happening this week in economics? - Deloitte",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Potential North American partner / customer relevance",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
+      "id": "e9b7eaaed94c1a",
+      "cat": "Opportunity",
+      "title": "Metra Group Completes Amiviz Acquisition in First Step of Investcorp-Backed Plan - Arageek",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Potential North American partner / customer relevance",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM2ZSRFE3eFhhYjJaUG0tRDdsT2UyeGhwYTVYRWFvVElCZTUybW5OM3RFMC13VjVvZ21NQjZDRzBDUEdDSkhfNXM5MFpDSmE0VzNzYzBUZ01PcEppY1VCOGJJdkl6ZUVTbEFZYVlxdFFKQXF6UG5FQzdoUmlweVVYeXlickY2b3k3NXBkWFVsTWprRld4cElzck1wbERmOUJwS3I5WGtfelIwRUk?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
+      "id": "abc6ee03611fc9",
+      "cat": "Open Models",
+      "title": "OpenCode Free Models: $0 Stack, 12 Steps, 60 Min [2026] - shattered.io",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0ZzltQTV2OVpDajVHd0tEbGxQc3c4b3kwem1WWHh0dHg0SXN6aVYwNkc3SnF2aW1pUzd3dm00R2V1RFAwckFuQWU5MEZTR3VqSW91VnBfMVNQZXNPdkZ1UVJpRE94cW1GQlZoQ0JmZ0ppM255MDc3a1ozZVBsUUU?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
+      "id": "1dca96cc6534f4",
+      "cat": "AI Dev Tools",
+      "title": "Perplexity Launches a Coding Agent That Swaps AI Models Mid-Task - Arageek",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVlJKSzJBNEQ5cXZaaGJiY2ZYZmFhRUNmODg4SEN3SjFfT1NGOHRRc3lGVjlrZ0VXNUVMNE15OEtEdUcwQnB1cTl3TUpKNXFVbl9JYjVUZEtQd2dwMGtYazhadGtpdU53ZnBhVkh5SmVfekEtOVItb2VCX1lfdnhzdjV3bUJsTmdqYWNrcEU0czNxSTVCNVE?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
       "id": "8a8eb614061926",
       "cat": "AI Dev Tools",
       "title": "Grok vs Claude: $2/$6 vs $8/$40 Per Million Tokens - shattered.io",
@@ -987,9 +1287,9 @@
       }
     },
     {
-      "id": "4c87833b1e1426",
-      "cat": "AI Dev Tools",
-      "title": "Transitions.dev: UI Motion Skill for Claude Code and Cursor - explainx.ai",
+      "id": "a4ff8c5e6e28c6",
+      "cat": "AI & Cloud",
+      "title": "YC-backed Lilac builds autonomous agentic operations for gigawatt-scale GPU clusters - Dealroom",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 4,
@@ -998,8 +1298,8 @@
       "na_impact": 4,
       "na_impact_reason": "Cross-border AI platform or developer relevance",
       "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVDRhUDQ2LVg5UGw3RmVOd2pCZ2JRZnpjT1FhSFFiOElxekJlejFtR2NwUWNLWjFvZFd4Wi1jdFYtZGhEZG5mYXNoQko3VUZvbFQxSTd5b3RuSkFueXpDYkFlcjB6N1lIbThvLXh6T3hacW13SFJ0NHZYRFJ5RHd2U3FsWlRsUHBxN1ZxOXJmNVB5M0xlZVIxQTFrUzB1aE1IMVJjOEplN0JDbVhFWXNrZE1NMjJzR2lmZ1RN?oc=5",
+      "published_at": "2026-12-22T07:55:11+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHR6bkxkWXB0dEdzTGg1dW14T2ZZa3ZFQlJTaDhiY1NDZ2R3TWRKZjVLd2tadFBnWkF6THpJbmx1d2tiRW1YREYzVVBJZXBDNTFGVjNtazd2anloQzF3LVI0OUNzRVZtb0FWRmxHakRQQmEzRzNHUGk4eDVGelJFYXVZa0gwLXR4b1hVVExnZWo4RUF1cWlEbVdzenhFME5HMHRRV2djclJxT3R5YUNYbmpna2c2bEV6bHc?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -1062,34 +1362,9 @@
       }
     },
     {
-      "id": "616904d6854b8d",
-      "cat": "Opportunity",
-      "title": "What’s happening this week in economics? - Deloitte",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Potential North American partner / customer relevance",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "1a77cff27c2ddd",
-      "cat": "Open Models",
-      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
+      "id": "25e61203d14861",
+      "cat": "AI Dev Tools",
+      "title": "Top AI Agents in 2026: The Full List of 30 Tested and Compared - Fello AI",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 4,
@@ -1099,7 +1374,7 @@
       "na_impact_reason": "Cross-border AI platform or developer relevance",
       "date": "2026-12-21",
       "published_at": "2026-12-21T08:00:00+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJWEF6NXdfZVZqYkVIdlF4cTBKdThTUFdvS3RHc0o1cnlRcEJ4MVFyem5jeXQ2bi13aWVDM0FyX05HaXl6UklNOVVqZw?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -1125,6 +1400,31 @@
       "date": "2026-12-20",
       "published_at": "2026-12-20T13:18:46+00:00",
       "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUZMQ1h3aXVNVkFCX01xamotSThPYjNNNW43RGRqU29ITzVaZm50dmdDLXlsbi1zUmlnVDFid09MRlNjOHBGSkxmeW8zNVlwVmY2NUwtNFVWQTFIVDFKUE9EaTdDWlhWQURZVGFvRS1kVkctYndhMEc5dEsyT1k1U1lTdThWNzZ0TEE?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
+      "id": "195e3e82023ca4",
+      "cat": "Open Models",
+      "title": "DeepSeek 4.1 Flash runs on one RTX 3090 with Magnitude at 12 tokens/s - Pasquale Pillitteri",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 4,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T11:14:39+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek1JaWx5WWRWOWNUN3g4SDVRbUQ3RHAwb1VETl9nXzFCeE9laktjUFZPdV8wOXZHc196azUyS3FvR1hlWjVnNEgyOFNhMFBEbUZZbGk0TEh0ZG1PeUJndE1GeGhCbGg4akNxaE1PZWp4T0xaTnFVUlVTWm43UWJVNFhVbGEtcWdHQjRJ?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -1287,56 +1587,6 @@
       }
     },
     {
-      "id": "1dca96cc6534f4",
-      "cat": "AI Dev Tools",
-      "title": "Perplexity Launches a Coding Agent That Swaps AI Models Mid-Task - Arageek",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Cross-border AI platform or developer relevance",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T20:07:18+00:00",
-      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVlJKSzJBNEQ5cXZaaGJiY2ZYZmFhRUNmODg4SEN3SjFfT1NGOHRRc3lGVjlrZ0VXNUVMNE15OEtEdUcwQnB1cTl3TUpKNXFVbl9JYjVUZEtQd2dwMGtYazhadGtpdU53ZnBhVkh5SmVfekEtOVItb2VCX1lfdnhzdjV3bUJsTmdqYWNrcEU0czNxSTVCNVE?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "7c8b7d4ca2e8dc",
-      "cat": "Opportunity",
-      "title": "How Antares Became a $4B Nuclear Company - dot.LA",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Potential North American partner / customer relevance",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T19:18:07+00:00",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSQ1Z5SGdJMng5Nk9vWnU2RlRpV09nRjluOXRRRWFxRk5BSXF5ZVRWVVVCWGV3Z2hrSWNPOThkd3NCMFlrbmhNQzFjZExvSVhwVVM0R2pQYU1IYzU4T21VRGNyMjRXaGlfSXM1SEI0UXRBWmhNMEE?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
       "id": "cb9e4712284860",
       "cat": "Partners",
       "title": "Hewlett Packard Enterprise stock jumps 5% after Morgan Stanley upgrade, with $69 target implying ~30% upside - BigGo Finance",
@@ -1362,119 +1612,19 @@
       }
     },
     {
-      "id": "db019c594eef95",
-      "cat": "Partners",
-      "title": "Products Of The Year 2026: The Finalists - crn.com",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Potential North American partner / customer relevance",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T12:31:54+00:00",
-      "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZDZDMmxvcGdiTTVfQXdBNlgwUUpkWV9Nd0hmYUllV21ab3hsQ1pqMTljenRhMUJQdXFWdkZoOGRHUzlLVkM4bWxpU1dfNnJyYTNTQnlMQ1d2eEJlMnBqMGNlWElHQWZ4MGRRckFBa2ZFTDFCTW9mVEV0dGt0RVdCd3JfWm1BSG1TRG0xNUc4bUFoeTlL?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "ca3b92d8b8fc28",
-      "cat": "AI Dev Tools",
-      "title": "Antigravity vs Claude Code: 65.5% vs 16.0% Usage - shattered.io",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Cross-border AI platform or developer relevance",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T12:02:56+00:00",
-      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DT3UwQXZtWHBnZ2tRYzFqV1p0TEdDUUZya0hOcFhuZzRDX19HTnhBWXp6eXpvMGduWHFqeGd6QnNQWTNSV3VXdk1FR0s4N19wczZYV2FPX015NGRQdkt2ZEkySXRNa01SVXl4UENRa0FkYk9TazF2UGlRQzhiOGs?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "31500ae2cc13fb",
-      "cat": "Opportunity",
-      "title": "Press Release: Sharon AI Secures US$400 Million GPU-Backed Debt Facility With Brookfield - Moomoo",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Cross-border AI platform or developer relevance",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWRBLUdrajZkN1l6VzhLZGI1ZGxOUjZjR3VocjcyN0ZQM3F4RWVEV18tRHdZbFd6QVdrT3hRczV3SWQyVGN1dVB6TkxkYVkzOUxGT09Cc2xYYlBheG0tTzhKVnpjSHJ4OXhEdGhoZ1VPMXNBVXlGVkNwQkVtcHJJYlJPeDl1ZXI4Y25JdHJ2dnVmLU5SckhZUV9vRmVrYm5JdzhCaEIybw?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "d64ff97457b758",
-      "cat": "Open Models",
-      "title": "Mistral vs Qwen: Which Open-Weight AI Offers Better Value? - Emergent",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Cross-border AI platform or developer relevance",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T11:17:14+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBySmdJY3RiNWtQQ213SXVFdWlUUnFDUnZQMEVhOFB0MjVlSFV1aG50QUpPNU5fWU1wSThYbDQtNmtnVVUyUGJuTFZwNV9vdUhYVmtr?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "d6266ae143d960",
+      "id": "51d6d8c6dba966",
       "cat": "AI & Cloud",
-      "title": "Nutanix to Extend Nutanix Agentic AI, Empowering Neoclouds to Deliver Higher Value AI Services - HPCwire",
+      "title": "Why Kubernetes Cost Monitoring Rarely Matches The Cloud Bill - Dataconomy",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
+      "score": 2,
       "region": "Unconfirmed / global",
       "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "North American enterprise infrastructure relevance",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPckZ5bkRKVjZVb0swV2NydVN4Uk9ZeVRydjB4ZzFYR19PNEdiZ0RIVzZXdzlkeTlGZ0dmZWV6SHhlUU1RQWpBSUUwOU1XbUtpdkRiMnBwRl90elF3cloxcEdSbXh2SXhtRUFPMUZwa29fc29sekRaVl8wOFE4Y09nWlVTVUJ2a0NDbEZhR3E2TFlrQmJFRTMzX3pRQ3FPT3loX0tUNU9JekswOEU1aUYxaTFEVk14Vy1QT0plU2xudEtQR1J3cDNyQ1R1MVl2cmo2Vmxpbk1lV1RFVWM?oc=5",
+      "na_impact": 2,
+      "na_impact_reason": "North American impact not yet established",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T11:10:55+00:00",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUtpTUdNOXJDVk1DUTZfYkRVc2FPdlh5Ql9hWm1aUjZVLWZJa3g0aVlaMTZXNVlwZEQweXcyYmU5VE5NZ0FtX2JSZTZxT254ZHptVlhqNTFBa2pwTWpYQUg2WE5KMmp6dVNFXzkzSjdmcFJyYjk1YVo5aGZJdEhDbmxORDk3c3JiRERjUEtqT1VkZE12WXNTMmg5cw?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -1487,19 +1637,19 @@
       }
     },
     {
-      "id": "d9f6b1e67a54ac",
-      "cat": "AI & Cloud",
-      "title": "Cloud FinOps Market Report 2026-2031, by Service Model, Geo, Tech - MarketsandMarkets",
+      "id": "794df54eba88d4",
+      "cat": "Security",
+      "title": "CISA orders emergency patching after hackers exploit Quantum CatDV zero-days - CEO Economy",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
+      "score": 2,
       "region": "Unconfirmed / global",
       "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Cross-border AI platform or developer relevance",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSXRVX0tkODM0QmxZUVFpSVBBckdLQnpoaWZXNmF4WjBwTlRCcDU3d1gwNU1oalNRSG9PVzRmM2pCTFF6dFltUUxMc3dsM0d1YWhOZkNqTURwZGZFY2QwOEVjSld1NjBXUGd5SV9EbGV2eE10SEZKT3BCQjQwbWRxbWZpcUFSZllIc1RF?oc=5",
+      "na_impact": 2,
+      "na_impact_reason": "North American impact not yet established",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T21:33:55+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmhqUWpkQUE5bmc3T2dUN3h4VTE1NE1GYlB6eUZQaV9jRURLOVBOcmgxa2FwcVVHYnJqOUt1UXdqaEptOWhIZTZ3STQwdlE1Sl9hNHVHYTRfTTdYdFY4NC1vMlBoNG5aQVppUUllTTNqRHNLd0dFcEw1azlESkNXQmRKLVRqT3lWTlRuZmJXekQ2WFRNdTRfQzNTQnlTVGhOMjlB?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -1512,69 +1662,19 @@
       }
     },
     {
-      "id": "66cb204d91c13e",
-      "cat": "AI Dev Tools",
-      "title": "Pipixia API & MCP for AI agents — 17 tools from $0.0011 - OrcaRouter",
+      "id": "f69d26a5cff474",
+      "cat": "Security",
+      "title": "CISA adds CatDV and Movable Type to its catalog of exploited vulnerabilities - Observatorio Blockchain",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
+      "score": 2,
       "region": "Unconfirmed / global",
       "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Cross-border AI platform or developer relevance",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T05:49:57+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VLWh1VExTRkx1LTBjNGppcG9uenVZdHIwV2lEcDBhYlVMOHlWR3pFOUZMMGFGT2daR05HMHVnYWZQMmdlQzRkbkpMU0FKRDF4?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "c39fed08af1f9a",
-      "cat": "Frontier AI",
-      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises - MarkTechPost",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "North American enterprise infrastructure relevance",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T02:26:21+00:00",
-      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHJNY1B6elpKWkhSNTRhVTZnbGUyLW5YQ1FFUm1xblJlbloyNmJybnlUMXBheDh2ZWZKTDg0aTVVbW1DeEIxcnhVQTg4R1hNbVdfRFVyd3dyWkxUZThCVE9wclBFRGpfTGFnTFV1cUF2aWY5NmtMV04zZFlhYnZ5OTdURDV2M3VqX2h3N19VeTF4YjlobmFZ0gGXAUFVX3lxTE5Mck1jUHp6WkpaSFI1NGFVNmdsZTItblhDUUVSbXFuUmVuWjI2YnJueVQxcGF4OHZlZkpMODRpNVVtbUN4QjFyeFVBODhHWE1tV19EVXJ3d3JaTFRlOEJUT3ByUEVEal9MYWdMVXVxQXZpZjk2a0xXTjNkWWFidnk5N1RENXYzdWpfaHc3X1V5MXhiOWhuYVk?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "fbb2611f4cf8c2",
-      "cat": "AI Dev Tools",
-      "title": "FLUX MCP Adds FLUX 3.1 Image and Video on Studio Credits - OrcaRouter",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 4,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 4,
-      "na_impact_reason": "Cross-border AI platform or developer relevance",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T20:33:02+00:00",
-      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQml3a25TT2N5N1BhVzM5YzNBWUZVcGRvSThQMkVJUEFjUzFjZ3J2TldsSzZxSmw1SUhTVGNEdFJ5c0RqUG1ETTl6c0lYZWFzTmVPTlFrdWpIa3NZWmh5c2IzVnJpQ1l6MENMcmtKN0x0RGR0RHRtcWFLY2s2SGJwQw?oc=5",
+      "na_impact": 2,
+      "na_impact_reason": "North American impact not yet established",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T16:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOXF0SXF3WnY5a09vVDE0bDNoVHRmTURoVlBPOTh6amJrbmxFMDVaNXpCd0dEWERHZ3hlNDdWT3pZeEhmWVQzX0Y5Q0R0bVM5VS1QMGFhQ0lKaWNFZjNjYVJEMVRhbGI2N3hkRTR3NmphOUxpcXZPNmJKM2JfaVUzUE91VjRIRjQ3ZklDWHhsaWtVcmg1X2V4VkZOQ0JxbmRQcmt3?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -1687,9 +1787,9 @@
       }
     },
     {
-      "id": "4c8afdd926a79a",
-      "cat": "AI & Cloud",
-      "title": "Kenilworth Community Benefits Agreement | CoreWeave Blog - CoreWeave",
+      "id": "bcfa13c8e129b8",
+      "cat": "Security",
+      "title": "Warning: Actively Exploited Vulnerability in Apple iOS and iPadOS and Certificate Validation Flaw with Public PoC, Patch Immediately! - CCB Belgium",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 2,
@@ -1698,8 +1798,8 @@
       "na_impact": 2,
       "na_impact_reason": "North American impact not yet established",
       "date": "2026-12-23",
-      "published_at": "2026-12-23T19:21:45+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15TmV0LTYydlo3ZVg0dEZBZkt5YkZGNmR3YlR6OE1vYU1QYjFZX1oxNWF0OTJ3MGJNSGZUMEt0ZUwxSDBHODhVZG5WQjBaREJnZFYwUzJ4Yk1aNllyTHF6bkNCRl9zMUM4RXhGNVVSSXdMWGxTaGdYLTBR?oc=5",
+      "published_at": "2026-12-23T22:14:02+00:00",
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVVFyS3NPanV5ZU1SdVdCeUl5SEI4T0RibUFFbkR2UTBDUXNTanByMVllZm5uTXJBblJJSjJGWUFlMmI4cnNlRGMxUEMzTDNrVVhNeWwtRTNCM20tQ0FZQVdPRkhiZlVkM1N5MDF5Y1VNZHNCcnJxejVUY0ZiekVwVHFQYmswbU5JcHJVNEEyZWRIVFZobmN0YkM0TGRpX1k1NlNSTVZkQTRsVXVhLW5nV0Z1bThRdWxSWXBIMUlPYw?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -1723,7 +1823,7 @@
       "na_impact": 2,
       "na_impact_reason": "North American impact not yet established",
       "date": "2026-12-23",
-      "published_at": "2026-12-23T16:18:45+00:00",
+      "published_at": "2026-12-23T16:25:48+00:00",
       "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CWlFtSjJxdGZBU2s3aUVQWmdRTHZJcXZLOF9NeVpwcnE3NmxiTWR4SENBWl9OWThHQ01wYW5QcVFxLTFmZG5rdUlhOWRRUmYtWjFiZGdrZ2xKTms1VWQ0TUJjX2pXTlE?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
@@ -1937,31 +2037,6 @@
       }
     },
     {
-      "id": "a51474d02a401e",
-      "cat": "AI & Cloud",
-      "title": "Nvidia Shares Face Pressure as AI Infrastructure Risks Grow - Demokratis.co.id",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 2,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 2,
-      "na_impact_reason": "North American impact not yet established",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T13:49:34+00:00",
-      "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE5icjY0SU9oTkx5NnJVOGJKbnVQT0pHU1NfUEFxZkNjVzV1N1VSUDRHY3ZuMWE1anJUejctcXhTT1JNd2xUQmJ6LWVHeGNhMEpxWFluODNMb2pjd1BXTzFPYUlNeHZrcENuU09FNTNLODlKUQ?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
       "id": "6b9b7d25bb1f57",
       "cat": "AI & Cloud",
       "title": "Intel wins Chinese AI chip deals as Nvidia stalls - Techzine Global",
@@ -1975,31 +2050,6 @@
       "date": "2026-12-22",
       "published_at": "2026-12-22T12:14:07+00:00",
       "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGEwbUJWX014TWhlaGZqWF9JY1pjc2hCenp3cTIzOUNKdWpVQmlvM3JHMFBUVzdXWGV5cXozekpoVFFqOXM2SG9LUksxOXR4Z2FRLXU4anNkVHVFWmxpRUpPOThaOU5uRno4T0gybTJxc0N6WVNrNnV1QmFSTXdGX1h1Nktxb2dUdU81VktReWctWHdtMVozSW91MVJwN3JtZGxjMw?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "4d045a60a3eb7a",
-      "cat": "Emerging",
-      "title": "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth - Bloomberg.com",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 2,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 2,
-      "na_impact_reason": "North American impact not yet established",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T12:00:12+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXJwek5aSlZfX1Q3ZGY1VFpSeEFKSjFrSS1VN3NUNWduMVh6U094VWE3VzVScWFDSmJ2M1R6SWJuX0ZYczlleXZ4X0lzWGNmM0VQV1JUTk5Pczh1RWdrZnM4bGlTanhqR2FESmpxNTVIcTAtMTN4YmhyeTg3Nm9mQS1UWFNuVEhIMUlpUmNybUVaTEJvMnVnWmdYZnhMc255Sll4Tkt0azRRdF9ZU2wxY2tjaExxZ1FpRXU3d25QLUVCZw?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -2037,9 +2087,9 @@
       }
     },
     {
-      "id": "0fe2f656720487",
+      "id": "ec06d27c7a4d23",
       "cat": "AI & Cloud",
-      "title": "U.S. and EU examine Nvidia’s multi-billion acquisition - Techzine Global",
+      "title": "💻 Santa Clara IT Roles With Multiple $150K+ Openings - NewsBreak: Local News & Alerts",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 2,
@@ -2048,8 +2098,83 @@
       "na_impact": 2,
       "na_impact_reason": "North American impact not yet established",
       "date": "2026-12-22",
-      "published_at": "2026-12-22T09:43:18+00:00",
-      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWtRMVh0UzFBT0FZbVJyTEpsLWVtb191cDFUenlwREJrNTF6Rk92UFdWRkktYmo5RllweE1tcEZsRVRXYzdYMGVBbVhYWmxJcVRwOGxQVmMzbGo0ZE5CbmJ6YkhGVm9SY0xDbGVKQ29tcFZNMTVfRVpmeUR3SmRBMUwzQzhnQmZLM3pIU2VWbkNmOWhxVWtEY09feTZUSUNWV2xQYzh1OHpFcm9JWFE?oc=5",
+      "published_at": "2026-12-22T08:32:17+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEFab1BjdGNraVhhQVh4TVY3QU10OW5GOW1sM1Vzd1dZYU1fTXlqU2xQMWFEVUp3eEd5dzIyZVFrUUhLc1RCYWpsZklhdUxqUVQwLVdOcHBuUG1JS1R1TFFxNFpWU1EyaWRMZkJ5VjNkdXRYSDQxRnhhd1VscDV0X2h3Z1haM3FEQkpleTVabzJvMVZ1QkgzWmpRR0NsSC1uNkh4Q0hmT0pkWTdSQXppdDhzdDgzaHpOcHZwcWdRSW8tVnc?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
+      "id": "9f93c51db460fe",
+      "cat": "Security",
+      "title": "Applying artificial intelligence in reviewing, assessing, reporting, and developing remediation plans for security vulnerabilities in server infrastructure. - Vietnam.vn",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 2,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 2,
+      "na_impact_reason": "North American impact not yet established",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTFp3TDlfTHl3TF9ReU5sRHRSNXBmSjBUSENRMTN3MWxCYUstYnotUFBnbG1hM0oxQzE5eDFkTU9lSlRiQk5FdUQxcExYR0VLOUZzSjBtcVNsbXprN05ubDZtU3hVTWktVV9KeFd0Ni1talZyWVE1WEdieXFBbWhLdzVIRmQ1WktkM1RNTTE4ZUgyNWJkTlo5WUcwSWhsZWppRHN3djBBNENUemZoX2dwNU1sU2tzNFRpb1dISVplbjQ1RmRHd0VyY293Yl9iYUV4eko3T1VIeHl0MWVGR181N1cxTQ?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
+      "id": "b4208e0b3f6960",
+      "cat": "Emerging",
+      "title": "What’s new in AI infrastructure and orchestration in December - Google Cloud",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 2,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 2,
+      "na_impact_reason": "North American impact not yet established",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEJLWXRCYmZVWWdnRnoyMUh4dWktaWJEV1NJenBuRTNfMWQyd1RXTkx0V0wycnJFbmxxNHFnZFBsWFZKdl9SN1dXUjFTbVJ4Q1VYbjZCM0ZPMWNDcmRoM3R3ZmZNTUt4TE9vdHpEQTZFSF9oUXg5aXVZWEZhTGVJeURWOXBJaHF4MzE0N21TMW0tZmNTTUtXT19MUl8?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Not inspected",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": null,
+        "evidence": [],
+        "note": "Outside the top 15 automatic source checks."
+      }
+    },
+    {
+      "id": "bd17a8d3e12742",
+      "cat": "AI & Cloud",
+      "title": "CoreWeave (NasdaqGS:CRWV) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 2,
+      "region": "Unconfirmed / global",
+      "origin_region": "Unconfirmed / global",
+      "na_impact": 2,
+      "na_impact_reason": "North American impact not yet established",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IWHI2TEUxTzVzVlVueDhYWTAwS3FUOS1aUnVzakxDY0tyMld0MDJ3Nl9icFdPdy10NmJPZHFqOVZiNlRXZUVRNHhWZ2s2aDNvb2RMN3hIbWNPR0UzZnRfd0hRaGNjTWNwVlhXaVRVTmI2Q0R5SU1mYw?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -2187,31 +2312,6 @@
       }
     },
     {
-      "id": "b4208e0b3f6960",
-      "cat": "Emerging",
-      "title": "What’s new in AI infrastructure and orchestration in December - Google Cloud",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 2,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 2,
-      "na_impact_reason": "North American impact not yet established",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T20:46:43+00:00",
-      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEJLWXRCYmZVWWdnRnoyMUh4dWktaWJEV1NJenBuRTNfMWQyd1RXTkx0V0wycnJFbmxxNHFnZFBsWFZKdl9SN1dXUjFTbVJ4Q1VYbjZCM0ZPMWNDcmRoM3R3ZmZNTUt4TE9vdHpEQTZFSF9oUXg5aXVZWEZhTGVJeURWOXBJaHF4MzE0N21TMW0tZmNTTUtXT19MUl8?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
       "id": "98eaaa805505ba",
       "cat": "Competitive",
       "title": "SPONSORED: Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs - The Register",
@@ -2237,59 +2337,9 @@
       }
     },
     {
-      "id": "a394619f73089c",
-      "cat": "Security",
-      "title": "VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures - Infosecurity Magazine",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 2,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 2,
-      "na_impact_reason": "North American impact not yet established",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T09:00:00+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNC13ZUEzbmpzR2NOTFhtMkJpMHQzZDVRcDdoZjhxa3doaVpDMkh6NGhZa21OYW5lSTNFa3B3ejZQX1RzdlJtWEJfeXRZZDNENDFicFhmQU1nTzVlcDJ1WmZuMDFZQVR1d1N5NXd4alVZVGROb1M4d3dRLV9vRXFKX0dR?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "d0a38a32bed963",
-      "cat": "AI Dev Tools",
-      "title": "AI Hulud Worm: 345 GitHub Repos Poisoned in 44 Minutes - OrcaRouter",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 2,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 2,
-      "na_impact_reason": "North American impact not yet established",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T08:32:30+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkkxNUNDQ25QTlpxN21vR1EwT0NqanRRS25TaG1fdUExQU1pRVY5ZVZNSEhlMnJ4VEp0TnFtM0tTT0x4LURpLUlyaFd2ZVk4Zm4tZkh5YXcwZVlERmtaRDByWmNLODVpeDJBUmRNUzRVZk95VjVRNDZzYm9JZ1E4cDdHbHdqZFVy?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "57fb2347b25c7a",
+      "id": "42b14168e0aac1",
       "cat": "AI & Cloud",
-      "title": "IREN Expands AI Cloud & Texas Power Projects: What's Next for the Stock? - The Globe and Mail",
+      "title": "Compute USA Integrates The Entire Computing Infrastructure Lifecycle: From Hardware Procurement to Long-Term Asset Management - Technology Org",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 2,
@@ -2298,8 +2348,8 @@
       "na_impact": 2,
       "na_impact_reason": "North American impact not yet established",
       "date": "2026-12-21",
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeUFIYkYyVUlaZjVVdmN6YXgtRHhwVnpBV0w4dXdwRFhrZWdpQmVQVGtZSGU4ZDN5MUtuZGpqYk0yQ0htdVJmN1gzWFVqcDRocFlzYzRwQVVudXRKeWtRbUpzMzBTZEFqLVE3SDZIeUFnNDZOMzRpUmNuTU9NYWllNXAzQTJDY2xtbFpkeWtmcjNzNmotQmRtTEZjQk1fRHF5aTFfcHJBNjVUanNGeFV1ZEF0RWgzRDl0M25yWTViNy1PZGZzdEhORUJUZUdiMXhmUUhMTkxEbU52SGNXYTh3eXpYY1NSNlprX0lF?oc=5",
+      "published_at": "2026-12-21T14:10:13+00:00",
+      "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcXhKdUk0cjdZb0tHbVlyTDVEcHR2Rlk1eGNQRklGMENueS16NkFZazlsN3pPWUczTklibVB6eXU3SFR3RmtuS2FXd0Y2YmRvd2JaekFGSkRZNmd3ejIzTzlrMGk1UDR4M1VZZ0J1am91ck9tNlFRZ3FWTVJxa3F6NGhza2pQZFg1ZFd1Z2dOZWxBem1QZWN4ZEM1cWd1OGc3OUh6cGFSSEV3V2hTTjV6XzlsTHdMRldremVlY1FRRG1fWmc3ZXFnVkVINXRYUFJEN21JQzd1T0lYZ1FabmdQU1JxTjRjNjlydjBfbml1YVJ6d0xKY0E?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -2312,59 +2362,9 @@
       }
     },
     {
-      "id": "0de26f942d605f",
+      "id": "8b04e2b1fb8069",
       "cat": "AI & Cloud",
-      "title": "Iren confirms 3.2 GW of Texas projects in ERCOT Batch Zero Base Load - Telecompaper",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 2,
-      "region": "United States",
-      "origin_region": "United States",
-      "na_impact": 2,
-      "na_impact_reason": "North American impact not yet established",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T05:32:17+00:00",
-      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnE1eC1WbmFkRTlCVEoxQmpTdUM4MzlFUHNpR0pjRVhLWUFHd3hvcFdhYWRvRmJpT1BXSkZqelFhZmw4aDJMcG1PM0xlS29BN1RNanQzOVV0RlpqV0FzYWd4R1pfLUw5OTRCaXRMYUtNZzdBVDRLbVNSTjdybThVMzAzS0lOb29PVTRZUHlQT0VXM2R3UEVOY3ZXNEtIelJkOWtFRjlrWm50WlljUVFJ?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "fe564d99dfdfce",
-      "cat": "AI & Cloud",
-      "title": "Deloitte India launches NVIDIA-powered digital twin for AI data centres - TechGig",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 2,
-      "region": "Asia-Pacific",
-      "origin_region": "Asia-Pacific",
-      "na_impact": 2,
-      "na_impact_reason": "North American impact not yet established",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T04:53:07+00:00",
-      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWUdaQ2RBSklNMVJ5WGdMQ1h5WDd3NW1lb1RmNElsLVF5V1Z0ZUxFSm9lMllKY2dVMVlMcmJYLThVdkthZS1RQ2NaUEk5WFpSdDA0NFBqWXpfaUdkTU1GNm41TGlzWHAzcERNOE12bFI3YjhNYmRuaHhWM0VfN05GN29aV05WWGxZcjdJVlVCMzd5WS1mTzlsaU42eWJFWE1XTW9pdUMwcW1fZ3FNUEpZLU1nb20xc2hLZkFkNmFLTXZfdzV2Z2fSAcsBQVVfeXFMTk1Ea2V1THNDWU8yNFRlZzA2T1JERGZBdmNvdVRCb2tMSHJ5ZjM5RkNiZ3l6alRNTDZxeDlVT0dldnlaWHZaNDRYOXNkQW9UcnA2cWgtUmNjSjFnSlZuSHRVMUdwS1FrUUsxZmpoY1RlT3hYQ2dialhvb2pYcHNlbDE3V0Y5VE00czVjYVRndzR5dzJvUGZVbHJ3NmFRSGdyRkZLSWFkSkZWQzlmLUctYi0yMmE2TERhUGpGa09TLTF3R0ZZdU16Rlh6T28?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Not inspected",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": null,
-        "evidence": [],
-        "note": "Outside the top 15 automatic source checks."
-      }
-    },
-    {
-      "id": "7f9d62dc1e24ab",
-      "cat": "Security",
-      "title": "Mitel MiCollab: 8 Exploited Flaws, Dec. 21 Fix Deadline - shattered.io",
+      "title": "Ozan Kaya - President, Lightning AI - yespress.io",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 2,
@@ -2373,8 +2373,8 @@
       "na_impact": 2,
       "na_impact_reason": "North American impact not yet established",
       "date": "2026-12-21",
-      "published_at": "2026-12-21T04:38:21+00:00",
-      "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUlBSc19DN3lHVVBlaGNxWnhrcjRHNkMyOENtNTF0WTlEOHJrcWtnYmF1Ull2RXVOTWNOMGZITnRqNnhDZnRjVEplcTQ0aHUycEFfM0pyanhUOHlsOTZiVFpwRVpKWGlTTDRlUng4QUItcnYxOTZqMjZvTjR4VU5nak90bEdocjlFSUgzcnZtZ29CMVpz?oc=5",
+      "published_at": "2026-12-21T10:21:07+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBBYXdfM0xWV3Rlc184dzJQUlYtbDhvd0hVeU5YdHAxaUJ0SmZrN2NmVkdOeHpkMUF6d0FROVBpZVdLcTQ?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
@@ -2390,6 +2390,6 @@
   "editorial_audit": {
     "method": "Source provenance and accessibility only; no independent fact-checking",
     "count": 15,
-    "checked_at": "2026-12-24T17:33:44.899738+00:00"
+    "checked_at": "2026-12-25T17:29:55.433148+00:00"
   }
 }
