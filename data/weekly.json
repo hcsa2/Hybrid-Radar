@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-25",
+  "date": "2027-01-01",
   "stories": [
     {
-      "id": "625ba8dea273d4",
+      "id": "ed0b2dc6ab0b3f",
       "cat": "Opportunity",
-      "title": "AI could transform Canadian startups in 2027, but six financial warning signs threaten their survival - Digital Journal",
+      "title": "Windsor city council to consider seeking federal money for AI infrastructure - Yahoo News Canada",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 5,
@@ -12,23 +12,23 @@
       "origin_region": "Canada / Quebec",
       "na_impact": 5,
       "na_impact_reason": "Canadian enterprise / public-sector relevance",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T22:26:30+00:00",
-      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVNVOUJpZ1BpYkxxT3QxT0h0ZDVxS3RnX0JiY0FFb0xQX1FVRWNWWjJxM1A0QzJGOFREZGo1bkFyOWhmeTl3eHUweTBJS0hlY0NGOHJwUkNERjVJNDM1Wm9laUVxa3pNUmdmamZxeWZjbFpMWEhGTXNlSlF5aTF0cG5lVzZaN21xSm5tejZHRjR3SlBnVzVmT2dqcktUbzNYSXM2NGVwOUZ1ZzhWRExRaDl5RlNWMW45dHVhU3hiMHlaVUFEQmdKNTUyWnpmSzlod095bDR0VQ?oc=5",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T22:49:31+00:00",
+      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOHR5bFZLbkxTcURMWWtfaWhuSXBQejJkcU9VajBKdmhyV1JINElPVktaeUNjN005QTh0UGVVc1JjNGhpSS02VHkzdm05bWpLWW5kWTdsdDc0YWtISExNQmhYam5BbS1LOWU4NFBqWDI2RHNVV1N1U3hTUDc5eGNIdDNYQ2s?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-25T17:29:54.075156+00:00",
+        "checked_at": "2027-01-01T18:44:24.149700+00:00",
         "evidence": [
           {
-            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVNVOUJpZ1BpYkxxT3QxT0h0ZDVxS3RnX0JiY0FFb0xQX1FVRWNWWjJxM1A0QzJGOFREZGo1bkFyOWhmeTl3eHUweTBJS0hlY0NGOHJwUkNERjVJNDM1Wm9laUVxa3pNUmdmamZxeWZjbFpMWEhGTXNlSlF5aTF0cG5lVzZaN21xSm5tejZHRjR3SlBnVzVmT2dqcktUbzNYSXM2NGVwOUZ1ZzhWRExRaDl5RlNWMW45dHVhU3hiMHlaVUFEQmdKNTUyWnpmSzlod095bDR0VQ?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOHR5bFZLbkxTcURMWWtfaWhuSXBQejJkcU9VajBKdmhyV1JINElPVktaeUNjN005QTh0UGVVc1JjNGhpSS02VHkzdm05bWpLWW5kWTdsdDc0YWtISExNQmhYam5BbS1LOWU4NFBqWDI2RHNVV1N1U3hTUDc5eGNIdDNYQ2s?oc=5",
             "kind": "RSS discovery"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVNVOUJpZ1BpYkxxT3QxT0h0ZDVxS3RnX0JiY0FFb0xQX1FVRWNWWjJxM1A0QzJGOFREZGo1bkFyOWhmeTl3eHUweTBJS0hlY0NGOHJwUkNERjVJNDM1Wm9laUVxa3pNUmdmamZxeWZjbFpMWEhGTXNlSlF5aTF0cG5lVzZaN21xSm5tejZHRjR3SlBnVzVmT2dqcktUbzNYSXM2NGVwOUZ1ZzhWRExRaDl5RlNWMW45dHVhU3hiMHlaVUFEQmdKNTUyWnpmSzlod095bDR0VQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOHR5bFZLbkxTcURMWWtfaWhuSXBQejJkcU9VajBKdmhyV1JINElPVktaeUNjN005QTh0UGVVc1JjNGhpSS02VHkzdm05bWpLWW5kWTdsdDc0YWtISExNQmhYam5BbS1LOWU4NFBqWDI2RHNVV1N1U3hTUDc5eGNIdDNYQ2s?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
@@ -36,9 +36,111 @@
       }
     },
     {
-      "id": "0605d0dedd7894",
+      "id": "c46d450706ed71",
+      "cat": "Opportunity",
+      "title": "Juno Industries Qualifies Across All Streams of Canada’s Defence Drone Initiative Marketplace - TradingView",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 5,
+      "region": "Canada / Quebec",
+      "origin_region": "Canada / Quebec",
+      "na_impact": 5,
+      "na_impact_reason": "Canadian enterprise / public-sector relevance",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T15:11:04+00:00",
+      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTVM3eFVzNmx5Q2VzV0xnNzRSZnh3alB4QTh4ZUdkRnRJUWVkem82cU1iNDJSN1NsaWVuejBTaEV2elczOU10aUoxVHowZXJXYnJMTjVBMUIxaE1CVjJ5QVl4azhmRnRwbU1zUmVlOENISTJaaE8wZ3lnMnRpM3JEY243VldMQkw3MW9kRDAxNUZrSUgxT3RrVzlWZkRveno1Qnd5WHFSdDByYS14dG41aFlxRlBVSEhwS2haNzJMVFIwc0d2cnozVG5xSVI2NkNodmN3TGk3aXhPSnExTF9BbERsM3dYVkFKajNV?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Third-party source accessible",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": "2027-01-01T18:44:24.301089+00:00",
+        "evidence": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTVM3eFVzNmx5Q2VzV0xnNzRSZnh3alB4QTh4ZUdkRnRJUWVkem82cU1iNDJSN1NsaWVuejBTaEV2elczOU10aUoxVHowZXJXYnJMTjVBMUIxaE1CVjJ5QVl4azhmRnRwbU1zUmVlOENISTJaaE8wZ3lnMnRpM3JEY243VldMQkw3MW9kRDAxNUZrSUgxT3RrVzlWZkRveno1Qnd5WHFSdDByYS14dG41aFlxRlBVSEhwS2haNzJMVFIwc0d2cnozVG5xSVI2NkNodmN3TGk3aXhPSnExTF9BbERsM3dYVkFKajNV?oc=5",
+            "kind": "RSS discovery"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTVM3eFVzNmx5Q2VzV0xnNzRSZnh3alB4QTh4ZUdkRnRJUWVkem82cU1iNDJSN1NsaWVuejBTaEV2elczOU10aUoxVHowZXJXYnJMTjVBMUIxaE1CVjJ5QVl4azhmRnRwbU1zUmVlOENISTJaaE8wZ3lnMnRpM3JEY243VldMQkw3MW9kRDAxNUZrSUgxT3RrVzlWZkRveno1Qnd5WHFSdDByYS14dG41aFlxRlBVSEhwS2haNzJMVFIwc0d2cnozVG5xSVI2NkNodmN3TGk3aXhPSnExTF9BbERsM3dYVkFKajNV?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "kind": "Accessible source"
+          }
+        ],
+        "note": "Article accessible; independent corroboration not established."
+      }
+    },
+    {
+      "id": "df22e513f2cc29",
+      "cat": "Opportunity",
+      "title": "The year Canada bet on tech (and AI) - BetaKit",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 5,
+      "region": "Canada / Quebec",
+      "origin_region": "Canada / Quebec",
+      "na_impact": 5,
+      "na_impact_reason": "Canadian enterprise / public-sector relevance",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ybGZzU2hUaDVvMzZUajE0R0hud1hwVVRYS1pIWVZGc3Q4WEpIYlJvQVVWUlNEdTZMZFRPa3ZKRzZ6eGxzMzhSYXRHdDZCS1NJWW9pdkQtc19PZlNBRnI0clB3eDZrZw?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Third-party source accessible",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": "2027-01-01T18:44:24.403303+00:00",
+        "evidence": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ybGZzU2hUaDVvMzZUajE0R0hud1hwVVRYS1pIWVZGc3Q4WEpIYlJvQVVWUlNEdTZMZFRPa3ZKRzZ6eGxzMzhSYXRHdDZCS1NJWW9pdkQtc19PZlNBRnI0clB3eDZrZw?oc=5",
+            "kind": "RSS discovery"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ybGZzU2hUaDVvMzZUajE0R0hud1hwVVRYS1pIWVZGc3Q4WEpIYlJvQVVWUlNEdTZMZFRPa3ZKRzZ6eGxzMzhSYXRHdDZCS1NJWW9pdkQtc19PZlNBRnI0clB3eDZrZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "kind": "Accessible source"
+          }
+        ],
+        "note": "Article accessible; independent corroboration not established."
+      }
+    },
+    {
+      "id": "2819e463080d47",
+      "cat": "Opportunity",
+      "title": "The line between business and government is blurring in Canada, and not everyone is happy - Yahoo! Finance Canada",
+      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
+      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
+      "score": 5,
+      "region": "Canada / Quebec",
+      "origin_region": "Canada / Quebec",
+      "na_impact": 5,
+      "na_impact_reason": "Canadian enterprise / public-sector relevance",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVZFYXNDdGt6YU8tTTFMaDM4WEJuVV9Md2hWanNRdVFjM1AybjVrb1dLcHJram80OWYzZ1pIZzZJWmZPYUpHTTR4TWUtQnp6cm5kU0JSRmlMN2Exd283bE8yWmN6TkhlUjh5MmxYRWtOS2lQc29kVzBBbnRMUFFhQVktaDhIckxZUW1SOUtQdzBmSElN?oc=5",
+      "status": "RSS-discovered, unverified",
+      "editorial": {
+        "level": "Needs review",
+        "source_status": "Third-party source accessible",
+        "claim_status": "Not independently validated",
+        "confidence": "Low",
+        "checked_at": "2027-01-01T18:44:24.527082+00:00",
+        "evidence": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVZFYXNDdGt6YU8tTTFMaDM4WEJuVV9Md2hWanNRdVFjM1AybjVrb1dLcHJram80OWYzZ1pIZzZJWmZPYUpHTTR4TWUtQnp6cm5kU0JSRmlMN2Exd283bE8yWmN6TkhlUjh5MmxYRWtOS2lQc29kVzBBbnRMUFFhQVktaDhIckxZUW1SOUtQdzBmSElN?oc=5",
+            "kind": "RSS discovery"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVZFYXNDdGt6YU8tTTFMaDM4WEJuVV9Md2hWanNRdVFjM1AybjVrb1dLcHJram80OWYzZ1pIZzZJWmZPYUpHTTR4TWUtQnp6cm5kU0JSRmlMN2Exd283bE8yWmN6TkhlUjh5MmxYRWtOS2lQc29kVzBBbnRMUFFhQVktaDhIckxZUW1SOUtQdzBmSElN?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "kind": "Accessible source"
+          }
+        ],
+        "note": "Article accessible; independent corroboration not established."
+      }
+    },
+    {
+      "id": "2110537e587e62",
       "cat": "Competitive",
-      "title": "HPE's VM Essentials grows to 2,800 customers after VMware price shocks - news.lavx.hu",
+      "title": "HPE VM Essentials grows to 2,800 customers due to VMware exodus - Techzine Global",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 5,
@@ -46,23 +148,23 @@
       "origin_region": "Unconfirmed / global",
       "na_impact": 5,
       "na_impact_reason": "Direct HPE portfolio or partner relevance",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T10:17:04+00:00",
-      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnMyaTI0eG91S2t4ODlxUEZtMVNSeXNKTWgyRzB1QnRDczRwOGNKSVdvZUxpZERLS2RJOTJac3VHZlRWbDdaT2RoSTVNaHBEWGhCejl1VlhLV0ZWNEk0ejFodk9yVUdxa0l5Z2V1YWNMeWs4dVBKd0Z2WUdWLTNxNnFxTGt6OXFzVWZsSjItVFh2Z2RVcnJkbnJibnZMTE1G?oc=5",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28T13:16:49+00:00",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0ROeG5yTEpJRTFNVWROc2xnb1hBSlo5WnhhbC1rb1k3eENSLUlVWnRtX05lYjU2ZEJOd0ZWZGltQmR2VzRVSXhIODJYUGRGOHk5ZHBzTkpQUzlHM0d3UmdHakJYNncyREgwaWtCVE5XRnR4ZHZuUG5GVWNYbGp1aWV2cHRzT3dzNGpfM2R0QW5aMGdDNlVLcVJlLU1GeTNyNi1oczk2NnNzbi1UMGNWMmFvd0d1QQ?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-25T17:29:54.187277+00:00",
+        "checked_at": "2027-01-01T18:44:24.635315+00:00",
         "evidence": [
           {
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnMyaTI0eG91S2t4ODlxUEZtMVNSeXNKTWgyRzB1QnRDczRwOGNKSVdvZUxpZERLS2RJOTJac3VHZlRWbDdaT2RoSTVNaHBEWGhCejl1VlhLV0ZWNEk0ejFodk9yVUdxa0l5Z2V1YWNMeWs4dVBKd0Z2WUdWLTNxNnFxTGt6OXFzVWZsSjItVFh2Z2RVcnJkbnJibnZMTE1G?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0ROeG5yTEpJRTFNVWROc2xnb1hBSlo5WnhhbC1rb1k3eENSLUlVWnRtX05lYjU2ZEJOd0ZWZGltQmR2VzRVSXhIODJYUGRGOHk5ZHBzTkpQUzlHM0d3UmdHakJYNncyREgwaWtCVE5XRnR4ZHZuUG5GVWNYbGp1aWV2cHRzT3dzNGpfM2R0QW5aMGdDNlVLcVJlLU1GeTNyNi1oczk2NnNzbi1UMGNWMmFvd0d1QQ?oc=5",
             "kind": "RSS discovery"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnMyaTI0eG91S2t4ODlxUEZtMVNSeXNKTWgyRzB1QnRDczRwOGNKSVdvZUxpZERLS2RJOTJac3VHZlRWbDdaT2RoSTVNaHBEWGhCejl1VlhLV0ZWNEk0ejFodk9yVUdxa0l5Z2V1YWNMeWs4dVBKd0Z2WUdWLTNxNnFxTGt6OXFzVWZsSjItVFh2Z2RVcnJkbnJibnZMTE1G?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0ROeG5yTEpJRTFNVWROc2xnb1hBSlo5WnhhbC1rb1k3eENSLUlVWnRtX05lYjU2ZEJOd0ZWZGltQmR2VzRVSXhIODJYUGRGOHk5ZHBzTkpQUzlHM0d3UmdHakJYNncyREgwaWtCVE5XRnR4ZHZuUG5GVWNYbGp1aWV2cHRzT3dzNGpfM2R0QW5aMGdDNlVLcVJlLU1GeTNyNi1oczk2NnNzbi1UMGNWMmFvd0d1QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
@@ -70,9 +172,9 @@
       }
     },
     {
-      "id": "a0ccf1a8e9ea11",
+      "id": "59e2f2fd4c2e82",
       "cat": "Opportunity",
-      "title": "Why Canada is asking citizens to keep cash at home amid growing fears of AI-powered cyberattacks - Livemint",
+      "title": "Cohere Investment: What Canada’s $1.6 Billion AI Bet Is and Why Critics Object - Around Prague",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 5,
@@ -80,23 +182,23 @@
       "origin_region": "Canada / Quebec",
       "na_impact": 5,
       "na_impact_reason": "Canadian enterprise / public-sector relevance",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T05:53:56+00:00",
-      "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUXd5QlhWc2s5YVJkNE8xQlFIVnB1NjcycnJuTEFoVDBJT3h3WW5DN1N5Y05oLXZBZFJydXJBNGJodFZjRHAxQW9QNUl1enBGX25hNkEzU1RMa0FPa1d1QmF6MHlpUndlWUlfX0hybVV0bnFJYVlqSU14Q0tjVVRmNVNfY0NETGtGcVhhTWc3REU1eHpLcEpkcGVrWktOUW5qZDFlNXBQSndfM3RUVXJOZkpmYUNfa1l2OWRTYVBobzlBeDJGVGhRUmdxWGJ4SU9TRXB4cjhUX0V5QUNiMS01bGdYbER2N1JKSkhUZHNQOEd4QkNuUHlJRTNVR1LSAYICQVVfeXFMUGhlUGZ3dHhib0IzWkpSWkNHcDctbVNYTmwxZ2VGVmlUSVlTbHJ5Y25fYUFmaV9rdEs3WnpEcVpIUVV2N0llSm5jblQ4Nk4td19DNEtaTWlsYWZRVW83Z0k3TUxyRXFERnQ0emozOTNHWUtBQmJtZ0RzamJZSl8zNXNENmxjS3NhRFJ4TjVSc1lrZlliNFVlaG0zTGc2Vm1yS3dma0F4ODhvWjRpYWtaWVpUUWJvUlliNHBoOEtXWkhCRmNST0N2MkNwR3RMeHRqQWtpbkJPc3dmbURwOW9qWUt2WGhhRjJWdUY5NVVzVmljbEptMnN2MFlzdEgwbEtUcWZB?oc=5",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27T16:17:17+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUh6YW5LaDVsZzg5VXZsSU9Jc0d4RWg5OTY3bFRhWGxpSzBYeGRBbHZpM0JmUFF5ZkNGZFFIR08zeDhDNHlNTEc1QzZ5OVpZYk1Jb0liVWNDcUkzLUg2THBaeXpMck5qTU4xZDd6R1ZJU2kwM2RvNk5vYjQ0RUZuWkRVakJhNkNYeFpkbG5oTGE2a0lfbkdkeUk3dVFudklQZmlDazRTbVRQc2poSjdBVnFjRzBlSGdnTFE?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-25T17:29:54.268112+00:00",
+        "checked_at": "2027-01-01T18:44:24.743803+00:00",
         "evidence": [
           {
-            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUXd5QlhWc2s5YVJkNE8xQlFIVnB1NjcycnJuTEFoVDBJT3h3WW5DN1N5Y05oLXZBZFJydXJBNGJodFZjRHAxQW9QNUl1enBGX25hNkEzU1RMa0FPa1d1QmF6MHlpUndlWUlfX0hybVV0bnFJYVlqSU14Q0tjVVRmNVNfY0NETGtGcVhhTWc3REU1eHpLcEpkcGVrWktOUW5qZDFlNXBQSndfM3RUVXJOZkpmYUNfa1l2OWRTYVBobzlBeDJGVGhRUmdxWGJ4SU9TRXB4cjhUX0V5QUNiMS01bGdYbER2N1JKSkhUZHNQOEd4QkNuUHlJRTNVR1LSAYICQVVfeXFMUGhlUGZ3dHhib0IzWkpSWkNHcDctbVNYTmwxZ2VGVmlUSVlTbHJ5Y25fYUFmaV9rdEs3WnpEcVpIUVV2N0llSm5jblQ4Nk4td19DNEtaTWlsYWZRVW83Z0k3TUxyRXFERnQ0emozOTNHWUtBQmJtZ0RzamJZSl8zNXNENmxjS3NhRFJ4TjVSc1lrZlliNFVlaG0zTGc2Vm1yS3dma0F4ODhvWjRpYWtaWVpUUWJvUlliNHBoOEtXWkhCRmNST0N2MkNwR3RMeHRqQWtpbkJPc3dmbURwOW9qWUt2WGhhRjJWdUY5NVVzVmljbEptMnN2MFlzdEgwbEtUcWZB?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUh6YW5LaDVsZzg5VXZsSU9Jc0d4RWg5OTY3bFRhWGxpSzBYeGRBbHZpM0JmUFF5ZkNGZFFIR08zeDhDNHlNTEc1QzZ5OVpZYk1Jb0liVWNDcUkzLUg2THBaeXpMck5qTU4xZDd6R1ZJU2kwM2RvNk5vYjQ0RUZuWkRVakJhNkNYeFpkbG5oTGE2a0lfbkdkeUk3dVFudklQZmlDazRTbVRQc2poSjdBVnFjRzBlSGdnTFE?oc=5",
             "kind": "RSS discovery"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUXd5QlhWc2s5YVJkNE8xQlFIVnB1NjcycnJuTEFoVDBJT3h3WW5DN1N5Y05oLXZBZFJydXJBNGJodFZjRHAxQW9QNUl1enBGX25hNkEzU1RMa0FPa1d1QmF6MHlpUndlWUlfX0hybVV0bnFJYVlqSU14Q0tjVVRmNVNfY0NETGtGcVhhTWc3REU1eHpLcEpkcGVrWktOUW5qZDFlNXBQSndfM3RUVXJOZkpmYUNfa1l2OWRTYVBobzlBeDJGVGhRUmdxWGJ4SU9TRXB4cjhUX0V5QUNiMS01bGdYbER2N1JKSkhUZHNQOEd4QkNuUHlJRTNVR1LSAYICQVVfeXFMUGhlUGZ3dHhib0IzWkpSWkNHcDctbVNYTmwxZ2VGVmlUSVlTbHJ5Y25fYUFmaV9rdEs3WnpEcVpIUVV2N0llSm5jblQ4Nk4td19DNEtaTWlsYWZRVW83Z0k3TUxyRXFERnQ0emozOTNHWUtBQmJtZ0RzamJZSl8zNXNENmxjS3NhRFJ4TjVSc1lrZlliNFVlaG0zTGc2Vm1yS3dma0F4ODhvWjRpYWtaWVpUUWJvUlliNHBoOEtXWkhCRmNST0N2MkNwR3RMeHRqQWtpbkJPc3dmbURwOW9qWUt2WGhhRjJWdUY5NVVzVmljbEptMnN2MFlzdEgwbEtUcWZB?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUh6YW5LaDVsZzg5VXZsSU9Jc0d4RWg5OTY3bFRhWGxpSzBYeGRBbHZpM0JmUFF5ZkNGZFFIR08zeDhDNHlNTEc1QzZ5OVpZYk1Jb0liVWNDcUkzLUg2THBaeXpMck5qTU4xZDd6R1ZJU2kwM2RvNk5vYjQ0RUZuWkRVakJhNkNYeFpkbG5oTGE2a0lfbkdkeUk3dVFudklQZmlDazRTbVRQc2poSjdBVnFjRzBlSGdnTFE?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
@@ -104,9 +206,9 @@
       }
     },
     {
-      "id": "296014bf1f221c",
+      "id": "9887e19aa40c87",
       "cat": "Opportunity",
-      "title": "Robo.ai Inc. (AIIO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "title": "Ottawa Is Putting Up To $1.6 Billion Into Cohere And Critics Keep Asking The Same Question: What Exactly Does Canada Get Back? - www.mcgoo.com.au",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 5,
@@ -114,23 +216,23 @@
       "origin_region": "Canada / Quebec",
       "na_impact": 5,
       "na_impact_reason": "Canadian enterprise / public-sector relevance",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T21:54:17+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbWtKeXA4czQ1YkVMSXVZQ1ZORG5GYmJxX1huWkpveWpvRE05VDFMS0hLaWwyZ29mUkNDWll5TTFqT0JaTzBZZkgtZjRkS3lnc0E?oc=5",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27T11:50:17+00:00",
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVlIyZVphQmZDUllha1JMem4yZ0Eza1ZpenpVemNsZXFkcDFmQnN2RXNwdVdqNFNSUnJKX1pqSS1sYUtOekVLU1g2WDNpbXl5V1lDeUJDNnlITmNQVzlfYTBGSDlJQmh2WlBnN3NlTHBBakU5dHc1cDZNTnlsTDN5VUtKTnlob1AySURlSU9kOHNjbEkxbDN2R2ZpTnlNcF9xMlkxczdzUlJLSmlqaVhEMHljd1dSRElvUzJGTnNiTWVZRHpobVNYSWNHUjVpa0VrUVJKQnJCODdiVTI5bjNobWRpVQ?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-25T17:29:54.355929+00:00",
+        "checked_at": "2027-01-01T18:44:24.854864+00:00",
         "evidence": [
           {
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbWtKeXA4czQ1YkVMSXVZQ1ZORG5GYmJxX1huWkpveWpvRE05VDFMS0hLaWwyZ29mUkNDWll5TTFqT0JaTzBZZkgtZjRkS3lnc0E?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVlIyZVphQmZDUllha1JMem4yZ0Eza1ZpenpVemNsZXFkcDFmQnN2RXNwdVdqNFNSUnJKX1pqSS1sYUtOekVLU1g2WDNpbXl5V1lDeUJDNnlITmNQVzlfYTBGSDlJQmh2WlBnN3NlTHBBakU5dHc1cDZNTnlsTDN5VUtKTnlob1AySURlSU9kOHNjbEkxbDN2R2ZpTnlNcF9xMlkxczdzUlJLSmlqaVhEMHljd1dSRElvUzJGTnNiTWVZRHpobVNYSWNHUjVpa0VrUVJKQnJCODdiVTI5bjNobWRpVQ?oc=5",
             "kind": "RSS discovery"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbWtKeXA4czQ1YkVMSXVZQ1ZORG5GYmJxX1huWkpveWpvRE05VDFMS0hLaWwyZ29mUkNDWll5TTFqT0JaTzBZZkgtZjRkS3lnc0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVlIyZVphQmZDUllha1JMem4yZ0Eza1ZpenpVemNsZXFkcDFmQnN2RXNwdVdqNFNSUnJKX1pqSS1sYUtOekVLU1g2WDNpbXl5V1lDeUJDNnlITmNQVzlfYTBGSDlJQmh2WlBnN3NlTHBBakU5dHc1cDZNTnlsTDN5VUtKTnlob1AySURlSU9kOHNjbEkxbDN2R2ZpTnlNcF9xMlkxczdzUlJLSmlqaVhEMHljd1dSRElvUzJGTnNiTWVZRHpobVNYSWNHUjVpa0VrUVJKQnJCODdiVTI5bjNobWRpVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
@@ -138,9 +240,9 @@
       }
     },
     {
-      "id": "67cb30574ec4bd",
+      "id": "ff0aa4049057b9",
       "cat": "Opportunity",
-      "title": "Kelowna's Atomic47 wins Canadian government AI compute grant - Dealroom",
+      "title": "Technology sovereignty: Why Canada is fighting for control of its digital future - Digital Journal",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
       "score": 5,
@@ -148,23 +250,23 @@
       "origin_region": "Canada / Quebec",
       "na_impact": 5,
       "na_impact_reason": "Canadian enterprise / public-sector relevance",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T20:12:31+00:00",
-      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0N3QWZUWXZYZDFKaDhfdFFBbnQ0eEdnX0hOajNTV2IwYkdvc1luTGxLOXctYXFiUnhvSEVtTXhnWUMxMVRJeTdqLWV3ejA1U2dPYlY3MktqaHhlcE1rdU1keHAwRU1wcERwRWNGcl85aUZRMGh3b0pmdXpKaHdGRUJkZ3p3Xzk0R3RNMFRJU1JubzdaTnpMOFhR?oc=5",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T21:53:22+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDJBS3NnTWF6Z3FmSnpKYXBaaVNscEZWem93blczb21hSzBmbF85eWh3UHNfQW5EUUE0eFFXY3ZpRWt6bWhmTm5uS1ZTclRHOWhnTnhCNFdaMXdvTFFIX1hPOUUxWGh0bUdjNHp2czdLMVRpOWhYbGNkc2dlb1I5Y3ZseVFtb1ctTU1vTmF4RGYyOWhxR0JlVlhNRGw1NF9rTmprQmJyTWo3MTV4UzZDbGs2Qi1Sbm5BMDhN?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-25T17:29:54.462821+00:00",
+        "checked_at": "2027-01-01T18:44:24.966593+00:00",
         "evidence": [
           {
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0N3QWZUWXZYZDFKaDhfdFFBbnQ0eEdnX0hOajNTV2IwYkdvc1luTGxLOXctYXFiUnhvSEVtTXhnWUMxMVRJeTdqLWV3ejA1U2dPYlY3MktqaHhlcE1rdU1keHAwRU1wcERwRWNGcl85aUZRMGh3b0pmdXpKaHdGRUJkZ3p3Xzk0R3RNMFRJU1JubzdaTnpMOFhR?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDJBS3NnTWF6Z3FmSnpKYXBaaVNscEZWem93blczb21hSzBmbF85eWh3UHNfQW5EUUE0eFFXY3ZpRWt6bWhmTm5uS1ZTclRHOWhnTnhCNFdaMXdvTFFIX1hPOUUxWGh0bUdjNHp2czdLMVRpOWhYbGNkc2dlb1I5Y3ZseVFtb1ctTU1vTmF4RGYyOWhxR0JlVlhNRGw1NF9rTmprQmJyTWo3MTV4UzZDbGs2Qi1Sbm5BMDhN?oc=5",
             "kind": "RSS discovery"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0N3QWZUWXZYZDFKaDhfdFFBbnQ0eEdnX0hOajNTV2IwYkdvc1luTGxLOXctYXFiUnhvSEVtTXhnWUMxMVRJeTdqLWV3ejA1U2dPYlY3MktqaHhlcE1rdU1keHAwRU1wcERwRWNGcl85aUZRMGh3b0pmdXpKaHdGRUJkZ3p3Xzk0R3RNMFRJU1JubzdaTnpMOFhR?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDJBS3NnTWF6Z3FmSnpKYXBaaVNscEZWem93blczb21hSzBmbF85eWh3UHNfQW5EUUE0eFFXY3ZpRWt6bWhmTm5uS1ZTclRHOWhnTnhCNFdaMXdvTFFIX1hPOUUxWGh0bUdjNHp2czdLMVRpOWhYbGNkc2dlb1I5Y3ZseVFtb1ctTU1vTmF4RGYyOWhxR0JlVlhNRGw1NF9rTmprQmJyTWo3MTV4UzZDbGs2Qi1Sbm5BMDhN?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
@@ -172,33 +274,33 @@
       }
     },
     {
-      "id": "73ad8cbda57e11",
-      "cat": "Partners",
-      "title": "Mindware and HPE partner to accelerate enterprise tech transformation in Saudi Arabia - Telecompaper",
+      "id": "f165aca8c613af",
+      "cat": "Opportunity",
+      "title": "Best AI Stocks to Buy in 2027: 10 Top Picks & How to Invest - The Motley Fool",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 5,
+      "score": 4,
       "region": "Unconfirmed / global",
       "origin_region": "Unconfirmed / global",
-      "na_impact": 5,
-      "na_impact_reason": "Direct HPE portfolio or partner relevance",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T12:39:10+00:00",
-      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkVhZjFUQkxTVU40ZDlXTUJ0MnNmejVKaWNfaXU5UlRRRUYwUFhEYUpUOTQwNE9FOVhRY09zMnI1Z3owOEYtU0J3bVFTaUlnSVNyd1BWeUFDUUdDRVlja0tjby1jb1dKMDhBZ3kxM3k0TmFORklyUTNLZnpfWHZzb3k3Yjg0d1dfeGdTOUVUd3JXYUJ4cEF1WFFnMDVJTFp5OXdSZm1BM1AyUVoxemxZYjk3QWxKYm5QNWxlcEVwY25wZ1RXemZV?oc=5",
+      "na_impact": 4,
+      "na_impact_reason": "Potential North American partner / customer relevance",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T13:58:00+00:00",
+      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-25T17:29:54.565649+00:00",
+        "checked_at": "2027-01-01T18:44:25.069968+00:00",
         "evidence": [
           {
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkVhZjFUQkxTVU40ZDlXTUJ0MnNmejVKaWNfaXU5UlRRRUYwUFhEYUpUOTQwNE9FOVhRY09zMnI1Z3owOEYtU0J3bVFTaUlnSVNyd1BWeUFDUUdDRVlja0tjby1jb1dKMDhBZ3kxM3k0TmFORklyUTNLZnpfWHZzb3k3Yjg0d1dfeGdTOUVUd3JXYUJ4cEF1WFFnMDVJTFp5OXdSZm1BM1AyUVoxemxZYjk3QWxKYm5QNWxlcEVwY25wZ1RXemZV?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
             "kind": "RSS discovery"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkVhZjFUQkxTVU40ZDlXTUJ0MnNmejVKaWNfaXU5UlRRRUYwUFhEYUpUOTQwNE9FOVhRY09zMnI1Z3owOEYtU0J3bVFTaUlnSVNyd1BWeUFDUUdDRVlja0tjby1jb1dKMDhBZ3kxM3k0TmFORklyUTNLZnpfWHZzb3k3Yjg0d1dfeGdTOUVUd3JXYUJ4cEF1WFFnMDVJTFp5OXdSZm1BM1AyUVoxemxZYjk3QWxKYm5QNWxlcEVwY25wZ1RXemZV?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
@@ -206,135 +308,33 @@
       }
     },
     {
-      "id": "f71639e52c5534",
-      "cat": "Opportunity",
-      "title": "Why Canada is asking citizens to keep cash on hand - BBC",
+      "id": "37f413094f5765",
+      "cat": "AI & Cloud",
+      "title": "Andhra Pradesh offers reserved NVIDIA H100 GPUs at ₹100 an hour - TechGig",
       "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
       "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 5,
-      "region": "Canada / Quebec",
-      "origin_region": "Canada / Quebec",
-      "na_impact": 5,
-      "na_impact_reason": "Canadian enterprise / public-sector relevance",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T23:02:47+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5X3Z1TE1jZkN3X281QnJVZWpqWUQ1empuWWlvNGJFbzN1VGp5NjY2MGE0UGdnOE1LSlpITElBNEF1X3EyNXk4NmNjVjYtWURFWDJnM3owbU1OVm8?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Third-party source accessible",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": "2026-12-25T17:29:54.644560+00:00",
-        "evidence": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5X3Z1TE1jZkN3X281QnJVZWpqWUQ1empuWWlvNGJFbzN1VGp5NjY2MGE0UGdnOE1LSlpITElBNEF1X3EyNXk4NmNjVjYtWURFWDJnM3owbU1OVm8?oc=5",
-            "kind": "RSS discovery"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5X3Z1TE1jZkN3X281QnJVZWpqWUQ1empuWWlvNGJFbzN1VGp5NjY2MGE0UGdnOE1LSlpITElBNEF1X3EyNXk4NmNjVjYtWURFWDJnM3owbU1OVm8?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "kind": "Accessible source"
-          }
-        ],
-        "note": "Article accessible; independent corroboration not established."
-      }
-    },
-    {
-      "id": "be4662a7ccd626",
-      "cat": "Opportunity",
-      "title": "AI boom threatens to push Canadian technology costs higher in 2027 - Digital Journal",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 5,
-      "region": "Canada / Quebec",
-      "origin_region": "Canada / Quebec",
-      "na_impact": 5,
-      "na_impact_reason": "Canadian enterprise / public-sector relevance",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T21:34:42+00:00",
-      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0tkRDYyRDI1MTFRaVBpcDNiSGs2bE9SaHhVWkJiR2pPNnBRdHNoSFdCVm1CcUZiNEl2ZC1OSkpJeWVNVlg1WUgyWEc4Ym5hNnctU1hwdkFaWjQ3X3lHc2YwWHdmeE5tSU5ESGJhc3ZSTVRmR1VPSnRpaVVndzFXSC1MX0tPdGVBWVpIMWk4NFVGYXlXc2VCX1pIVkczUXJHWWZFLWIxZFpEdw?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Third-party source accessible",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": "2026-12-25T17:29:54.730730+00:00",
-        "evidence": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0tkRDYyRDI1MTFRaVBpcDNiSGs2bE9SaHhVWkJiR2pPNnBRdHNoSFdCVm1CcUZiNEl2ZC1OSkpJeWVNVlg1WUgyWEc4Ym5hNnctU1hwdkFaWjQ3X3lHc2YwWHdmeE5tSU5ESGJhc3ZSTVRmR1VPSnRpaVVndzFXSC1MX0tPdGVBWVpIMWk4NFVGYXlXc2VCX1pIVkczUXJHWWZFLWIxZFpEdw?oc=5",
-            "kind": "RSS discovery"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0tkRDYyRDI1MTFRaVBpcDNiSGs2bE9SaHhVWkJiR2pPNnBRdHNoSFdCVm1CcUZiNEl2ZC1OSkpJeWVNVlg1WUgyWEc4Ym5hNnctU1hwdkFaWjQ3X3lHc2YwWHdmeE5tSU5ESGJhc3ZSTVRmR1VPSnRpaVVndzFXSC1MX0tPdGVBWVpIMWk4NFVGYXlXc2VCX1pIVkczUXJHWWZFLWIxZFpEdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "kind": "Accessible source"
-          }
-        ],
-        "note": "Article accessible; independent corroboration not established."
-      }
-    },
-    {
-      "id": "861dc2d862cdbd",
-      "cat": "Partners",
-      "title": "Mindware and HPE join forces to accelerate enterprise technology transformation in Saudi Arabia - Zawya",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 5,
+      "score": 4,
       "region": "Unconfirmed / global",
       "origin_region": "Unconfirmed / global",
-      "na_impact": 5,
-      "na_impact_reason": "Direct HPE portfolio or partner relevance",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T09:59:00+00:00",
-      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVlY4N0k4UHpYUnJiQ3g1YkxmZVdNTndyVnBSOWthLXk3ZmFERS1ILURHVE54a0Y3aXNFTGN5S0ZjYURNdm8xQnFUSFc5bC1GU2JZUnpzQXh1UmU1dDFBLTZ6R3c5bzBlRFJCWFBiaW5rTjFmUFhPNmNaX0xCSXJLNnFsakhsUkpZVERnbUlpeE00Y3Z0clQtcFc2OU1HTGJuYTlzN0c1SkNYTnl3TzRaUlZLemZ1NktCRmxEWmxndWljTlU3THdPMW9BZGN0Wk91SkpVcG4zVzBPOHducF9lcHhCMVRRTF9qRTJDRl9n?oc=5",
+      "na_impact": 4,
+      "na_impact_reason": "Cross-border AI platform or developer relevance",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T04:51:59+00:00",
+      "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjNncExwTzlzOXBGNWNQb0dJU29LdllpYXNocGtEZnZTQ2lUdnRaVk9TRmxBVWthSGhlWEptbnZnOEpGUVhaWFliMDd2U2RNTkVwemUwWmpLcHZiUWVlRThCaHRDZGQ2TUZsU0FoUVlVSEs0eXhtZHBOQ2p4N0FPSFo0dGJaSVUxNnBlNFBjUWhOQW1sN3MxbFZJVXhIOHIzZWk1c1EtQzQ0SDN3dFplbkUyV0V4VmNKRGfSAb8BQVVfeXFMTklKVExCQnFBaW9JTmgwOWdNM2Y2UW5ZS3c2ZU05YjVXTzd0X2hua3A2anAtMHh4amRneXhsOGUxVTVXa1BVMkxCeEl3SlZNWGdKOE9obFNlamZyWDN1eFJCWDRHcnp0U3p1NUZTZE9SaFhVS0N5OC1ERTlXZXpGUll1TXBVeFZXSndxU3QzT0NVeXNhOFZwNTlsTlY4UVRMZ3BwbnhncDBQVXB4cFh5aWVxMU5mb0ZRcm53cmRIOVU?oc=5",
       "status": "RSS-discovered, unverified",
       "editorial": {
         "level": "Needs review",
         "source_status": "Third-party source accessible",
         "claim_status": "Not independently validated",
         "confidence": "Low",
-        "checked_at": "2026-12-25T17:29:54.817469+00:00",
+        "checked_at": "2027-01-01T18:44:25.187006+00:00",
         "evidence": [
           {
-            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVlY4N0k4UHpYUnJiQ3g1YkxmZVdNTndyVnBSOWthLXk3ZmFERS1ILURHVE54a0Y3aXNFTGN5S0ZjYURNdm8xQnFUSFc5bC1GU2JZUnpzQXh1UmU1dDFBLTZ6R3c5bzBlRFJCWFBiaW5rTjFmUFhPNmNaX0xCSXJLNnFsakhsUkpZVERnbUlpeE00Y3Z0clQtcFc2OU1HTGJuYTlzN0c1SkNYTnl3TzRaUlZLemZ1NktCRmxEWmxndWljTlU3THdPMW9BZGN0Wk91SkpVcG4zVzBPOHducF9lcHhCMVRRTF9qRTJDRl9n?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjNncExwTzlzOXBGNWNQb0dJU29LdllpYXNocGtEZnZTQ2lUdnRaVk9TRmxBVWthSGhlWEptbnZnOEpGUVhaWFliMDd2U2RNTkVwemUwWmpLcHZiUWVlRThCaHRDZGQ2TUZsU0FoUVlVSEs0eXhtZHBOQ2p4N0FPSFo0dGJaSVUxNnBlNFBjUWhOQW1sN3MxbFZJVXhIOHIzZWk1c1EtQzQ0SDN3dFplbkUyV0V4VmNKRGfSAb8BQVVfeXFMTklKVExCQnFBaW9JTmgwOWdNM2Y2UW5ZS3c2ZU05YjVXTzd0X2hua3A2anAtMHh4amRneXhsOGUxVTVXa1BVMkxCeEl3SlZNWGdKOE9obFNlamZyWDN1eFJCWDRHcnp0U3p1NUZTZE9SaFhVS0N5OC1ERTlXZXpGUll1TXBVeFZXSndxU3QzT0NVeXNhOFZwNTlsTlY4UVRMZ3BwbnhncDBQVXB4cFh5aWVxMU5mb0ZRcm53cmRIOVU?oc=5",
             "kind": "RSS discovery"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVlY4N0k4UHpYUnJiQ3g1YkxmZVdNTndyVnBSOWthLXk3ZmFERS1ILURHVE54a0Y3aXNFTGN5S0ZjYURNdm8xQnFUSFc5bC1GU2JZUnpzQXh1UmU1dDFBLTZ6R3c5bzBlRFJCWFBiaW5rTjFmUFhPNmNaX0xCSXJLNnFsakhsUkpZVERnbUlpeE00Y3Z0clQtcFc2OU1HTGJuYTlzN0c1SkNYTnl3TzRaUlZLemZ1NktCRmxEWmxndWljTlU3THdPMW9BZGN0Wk91SkpVcG4zVzBPOHducF9lcHhCMVRRTF9qRTJDRl9n?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "kind": "Accessible source"
-          }
-        ],
-        "note": "Article accessible; independent corroboration not established."
-      }
-    },
-    {
-      "id": "081c46c97a1b14",
-      "cat": "Partners",
-      "title": "Hewlett Packard Enterprise (HPE) Ties New AI Partnership To Factory And Telecom Use - Yahoo Finance",
-      "summary": "Headline from a public RSS feed. Read the source for the reporting and context.",
-      "impact": "Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.",
-      "score": 5,
-      "region": "Unconfirmed / global",
-      "origin_region": "Unconfirmed / global",
-      "na_impact": 5,
-      "na_impact_reason": "Direct HPE portfolio or partner relevance",
-      "date": "2026-12-19",
-      "published_at": "2026-12-19T09:09:14+00:00",
-      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGJCakFQSmxaR3NCVGhOeGpNV3A3QmFjN2lJMHNPbUkxOTdMcmNEa3oyY283RTNScmtDVHlhWFZ6ZVBRUW5FbjZ3NG5EWHYzQXgtQkdCajlvZWFURVY0WnF4ajRxV2lPcFJ0Y2RwMVRWYnVtT3BqREo2VUVhMW5jeEdDcWo4LTdZOVRzdFpudGNwdVcyWUNBb0NPYVpJZXlH?oc=5",
-      "status": "RSS-discovered, unverified",
-      "editorial": {
-        "level": "Needs review",
-        "source_status": "Third-party source accessible",
-        "claim_status": "Not independently validated",
-        "confidence": "Low",
-        "checked_at": "2026-12-25T17:29:54.939323+00:00",
-        "evidence": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGJCakFQSmxaR3NCVGhOeGpNV3A3QmFjN2lJMHNPbUkxOTdMcmNEa3oyY283RTNScmtDVHlhWFZ6ZVBRUW5FbjZ3NG5EWHYzQXgtQkdCajlvZWFURVY0WnF4ajRxV2lPcFJ0Y2RwMVRWYnVtT3BqREo2VUVhMW5jeEdDcWo4LTdZOVRzdFpudGNwdVcyWUNBb0NPYVpJZXlH?oc=5",
-            "kind": "RSS discovery"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGJCakFQSmxaR3NCVGhOeGpNV3A3QmFjN2lJMHNPbUkxOTdMcmNEa3oyY283RTNScmtDVHlhWFZ6ZVBRUW5FbjZ3NG5EWHYzQXgtQkdCajlvZWFURVY0WnF4ajRxV2lPcFJ0Y2RwMVRWYnVtT3BqREo2VUVhMW5jeEdDcWo4LTdZOVRzdFpudGNwdVcyWUNBb0NPYVpJZXlH?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjNncExwTzlzOXBGNWNQb0dJU29LdllpYXNocGtEZnZTQ2lUdnRaVk9TRmxBVWthSGhlWEptbnZnOEpGUVhaWFliMDd2U2RNTkVwemUwWmpLcHZiUWVlRThCaHRDZGQ2TUZsU0FoUVlVSEs0eXhtZHBOQ2p4N0FPSFo0dGJaSVUxNnBlNFBjUWhOQW1sN3MxbFZJVXhIOHIzZWk1c1EtQzQ0SDN3dFplbkUyV0V4VmNKRGfSAb8BQVVfeXFMTklKVExCQnFBaW9JTmgwOWdNM2Y2UW5ZS3c2ZU05YjVXTzd0X2hua3A2anAtMHh4amRneXhsOGUxVTVXa1BVMkxCeEl3SlZNWGdKOE9obFNlamZyWDN1eFJCWDRHcnp0U3p1NUZTZE9SaFhVS0N5OC1ERTlXZXpGUll1TXBVeFZXSndxU3QzT0NVeXNhOFZwNTlsTlY4UVRMZ3BwbnhncDBQVXB4cFh5aWVxMU5mb0ZRcm53cmRIOVU?oc=5&hl=en-US&gl=US&ceid=US:en",
             "kind": "Accessible source"
           }
         ],
@@ -348,5 +348,5 @@
     "Which partners could help deliver a discovery workshop next week?"
   ],
   "methodology": "Selected public RSS headlines from the available seven-day feed, not a comprehensive or independently verified research report.",
-  "text": "HYBRID RADAR WEEKLY — 2026-12-25\nNorth America first | Global technology intelligence\n\n1. AI could transform Canadian startups in 2027, but six financial warning signs threaten their survival - Digital Journal\nDate: 2026-12-24 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVNVOUJpZ1BpYkxxT3QxT0h0ZDVxS3RnX0JiY0FFb0xQX1FVRWNWWjJxM1A0QzJGOFREZGo1bkFyOWhmeTl3eHUweTBJS0hlY0NGOHJwUkNERjVJNDM1Wm9laUVxa3pNUmdmamZxeWZjbFpMWEhGTXNlSlF5aTF0cG5lVzZaN21xSm5tejZHRjR3SlBnVzVmT2dqcktUbzNYSXM2NGVwOUZ1ZzhWRExRaDl5RlNWMW45dHVhU3hiMHlaVUFEQmdKNTUyWnpmSzlod095bDR0VQ?oc=5\n\n2. HPE's VM Essentials grows to 2,800 customers after VMware price shocks - news.lavx.hu\nDate: 2026-12-24 | Competitive\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnMyaTI0eG91S2t4ODlxUEZtMVNSeXNKTWgyRzB1QnRDczRwOGNKSVdvZUxpZERLS2RJOTJac3VHZlRWbDdaT2RoSTVNaHBEWGhCejl1VlhLV0ZWNEk0ejFodk9yVUdxa0l5Z2V1YWNMeWs4dVBKd0Z2WUdWLTNxNnFxTGt6OXFzVWZsSjItVFh2Z2RVcnJkbnJibnZMTE1G?oc=5\n\n3. Why Canada is asking citizens to keep cash at home amid growing fears of AI-powered cyberattacks - Livemint\nDate: 2026-12-24 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUXd5QlhWc2s5YVJkNE8xQlFIVnB1NjcycnJuTEFoVDBJT3h3WW5DN1N5Y05oLXZBZFJydXJBNGJodFZjRHAxQW9QNUl1enBGX25hNkEzU1RMa0FPa1d1QmF6MHlpUndlWUlfX0hybVV0bnFJYVlqSU14Q0tjVVRmNVNfY0NETGtGcVhhTWc3REU1eHpLcEpkcGVrWktOUW5qZDFlNXBQSndfM3RUVXJOZkpmYUNfa1l2OWRTYVBobzlBeDJGVGhRUmdxWGJ4SU9TRXB4cjhUX0V5QUNiMS01bGdYbER2N1JKSkhUZHNQOEd4QkNuUHlJRTNVR1LSAYICQVVfeXFMUGhlUGZ3dHhib0IzWkpSWkNHcDctbVNYTmwxZ2VGVmlUSVlTbHJ5Y25fYUFmaV9rdEs3WnpEcVpIUVV2N0llSm5jblQ4Nk4td19DNEtaTWlsYWZRVW83Z0k3TUxyRXFERnQ0emozOTNHWUtBQmJtZ0RzamJZSl8zNXNENmxjS3NhRFJ4TjVSc1lrZlliNFVlaG0zTGc2Vm1yS3dma0F4ODhvWjRpYWtaWVpUUWJvUlliNHBoOEtXWkhCRmNST0N2MkNwR3RMeHRqQWtpbkJPc3dmbURwOW9qWUt2WGhhRjJWdUY5NVVzVmljbEptMnN2MFlzdEgwbEtUcWZB?oc=5\n\n4. Robo.ai Inc. (AIIO) Stock Price, News, Quote & History - Yahoo! Finance Canada\nDate: 2026-12-23 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbWtKeXA4czQ1YkVMSXVZQ1ZORG5GYmJxX1huWkpveWpvRE05VDFMS0hLaWwyZ29mUkNDWll5TTFqT0JaTzBZZkgtZjRkS3lnc0E?oc=5\n\n5. Kelowna's Atomic47 wins Canadian government AI compute grant - Dealroom\nDate: 2026-12-23 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0N3QWZUWXZYZDFKaDhfdFFBbnQ0eEdnX0hOajNTV2IwYkdvc1luTGxLOXctYXFiUnhvSEVtTXhnWUMxMVRJeTdqLWV3ejA1U2dPYlY3MktqaHhlcE1rdU1keHAwRU1wcERwRWNGcl85aUZRMGh3b0pmdXpKaHdGRUJkZ3p3Xzk0R3RNMFRJU1JubzdaTnpMOFhR?oc=5\n\n6. Mindware and HPE partner to accelerate enterprise tech transformation in Saudi Arabia - Telecompaper\nDate: 2026-12-23 | Partners\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkVhZjFUQkxTVU40ZDlXTUJ0MnNmejVKaWNfaXU5UlRRRUYwUFhEYUpUOTQwNE9FOVhRY09zMnI1Z3owOEYtU0J3bVFTaUlnSVNyd1BWeUFDUUdDRVlja0tjby1jb1dKMDhBZ3kxM3k0TmFORklyUTNLZnpfWHZzb3k3Yjg0d1dfeGdTOUVUd3JXYUJ4cEF1WFFnMDVJTFp5OXdSZm1BM1AyUVoxemxZYjk3QWxKYm5QNWxlcEVwY25wZ1RXemZV?oc=5\n\n7. Why Canada is asking citizens to keep cash on hand - BBC\nDate: 2026-12-21 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5X3Z1TE1jZkN3X281QnJVZWpqWUQ1empuWWlvNGJFbzN1VGp5NjY2MGE0UGdnOE1LSlpITElBNEF1X3EyNXk4NmNjVjYtWURFWDJnM3owbU1OVm8?oc=5\n\n8. AI boom threatens to push Canadian technology costs higher in 2027 - Digital Journal\nDate: 2026-12-21 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0tkRDYyRDI1MTFRaVBpcDNiSGs2bE9SaHhVWkJiR2pPNnBRdHNoSFdCVm1CcUZiNEl2ZC1OSkpJeWVNVlg1WUgyWEc4Ym5hNnctU1hwdkFaWjQ3X3lHc2YwWHdmeE5tSU5ESGJhc3ZSTVRmR1VPSnRpaVVndzFXSC1MX0tPdGVBWVpIMWk4NFVGYXlXc2VCX1pIVkczUXJHWWZFLWIxZFpEdw?oc=5\n\n9. Mindware and HPE join forces to accelerate enterprise technology transformation in Saudi Arabia - Zawya\nDate: 2026-12-21 | Partners\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVlY4N0k4UHpYUnJiQ3g1YkxmZVdNTndyVnBSOWthLXk3ZmFERS1ILURHVE54a0Y3aXNFTGN5S0ZjYURNdm8xQnFUSFc5bC1GU2JZUnpzQXh1UmU1dDFBLTZ6R3c5bzBlRFJCWFBiaW5rTjFmUFhPNmNaX0xCSXJLNnFsakhsUkpZVERnbUlpeE00Y3Z0clQtcFc2OU1HTGJuYTlzN0c1SkNYTnl3TzRaUlZLemZ1NktCRmxEWmxndWljTlU3THdPMW9BZGN0Wk91SkpVcG4zVzBPOHducF9lcHhCMVRRTF9qRTJDRl9n?oc=5\n\n10. Hewlett Packard Enterprise (HPE) Ties New AI Partnership To Factory And Telecom Use - Yahoo Finance\nDate: 2026-12-19 | Partners\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGJCakFQSmxaR3NCVGhOeGpNV3A3QmFjN2lJMHNPbUkxOTdMcmNEa3oyY283RTNScmtDVHlhWFZ6ZVBRUW5FbjZ3NG5EWHYzQXgtQkdCajlvZWFURVY0WnF4ajRxV2lPcFJ0Y2RwMVRWYnVtT3BqREo2VUVhMW5jeEdDcWo4LTdZOVRzdFpudGNwdVcyWUNBb0NPYVpJZXlH?oc=5\n\nDISCOVERY QUESTIONS\nWhich upcoming virtualization renewals create a modernization opportunity?\nWhich AI workloads need private deployment, observability or runtime governance?\nWhich partners could help deliver a discovery workshop next week?\n\nEditorial note: selected public RSS headlines; original reporting and claims have not been independently verified."
+  "text": "HYBRID RADAR WEEKLY — 2027-01-01\nNorth America first | Global technology intelligence\n\n1. Windsor city council to consider seeking federal money for AI infrastructure - Yahoo News Canada\nDate: 2026-12-31 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMihAFBVV95cUxQOHR5bFZLbkxTcURMWWtfaWhuSXBQejJkcU9VajBKdmhyV1JINElPVktaeUNjN005QTh0UGVVc1JjNGhpSS02VHkzdm05bWpLWW5kWTdsdDc0YWtISExNQmhYam5BbS1LOWU4NFBqWDI2RHNVV1N1U3hTUDc5eGNIdDNYQ2s?oc=5\n\n2. Juno Industries Qualifies Across All Streams of Canada’s Defence Drone Initiative Marketplace - TradingView\nDate: 2026-12-29 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTVM3eFVzNmx5Q2VzV0xnNzRSZnh3alB4QTh4ZUdkRnRJUWVkem82cU1iNDJSN1NsaWVuejBTaEV2elczOU10aUoxVHowZXJXYnJMTjVBMUIxaE1CVjJ5QVl4azhmRnRwbU1zUmVlOENISTJaaE8wZ3lnMnRpM3JEY243VldMQkw3MW9kRDAxNUZrSUgxT3RrVzlWZkRveno1Qnd5WHFSdDByYS14dG41aFlxRlBVSEhwS2haNzJMVFIwc0d2cnozVG5xSVI2NkNodmN3TGk3aXhPSnExTF9BbERsM3dYVkFKajNV?oc=5\n\n3. The year Canada bet on tech (and AI) - BetaKit\nDate: 2026-12-29 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ybGZzU2hUaDVvMzZUajE0R0hud1hwVVRYS1pIWVZGc3Q4WEpIYlJvQVVWUlNEdTZMZFRPa3ZKRzZ6eGxzMzhSYXRHdDZCS1NJWW9pdkQtc19PZlNBRnI0clB3eDZrZw?oc=5\n\n4. The line between business and government is blurring in Canada, and not everyone is happy - Yahoo! Finance Canada\nDate: 2026-12-29 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVZFYXNDdGt6YU8tTTFMaDM4WEJuVV9Md2hWanNRdVFjM1AybjVrb1dLcHJram80OWYzZ1pIZzZJWmZPYUpHTTR4TWUtQnp6cm5kU0JSRmlMN2Exd283bE8yWmN6TkhlUjh5MmxYRWtOS2lQc29kVzBBbnRMUFFhQVktaDhIckxZUW1SOUtQdzBmSElN?oc=5\n\n5. HPE VM Essentials grows to 2,800 customers due to VMware exodus - Techzine Global\nDate: 2026-12-28 | Competitive\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0ROeG5yTEpJRTFNVWROc2xnb1hBSlo5WnhhbC1rb1k3eENSLUlVWnRtX05lYjU2ZEJOd0ZWZGltQmR2VzRVSXhIODJYUGRGOHk5ZHBzTkpQUzlHM0d3UmdHakJYNncyREgwaWtCVE5XRnR4ZHZuUG5GVWNYbGp1aWV2cHRzT3dzNGpfM2R0QW5aMGdDNlVLcVJlLU1GeTNyNi1oczk2NnNzbi1UMGNWMmFvd0d1QQ?oc=5\n\n6. Cohere Investment: What Canada’s $1.6 Billion AI Bet Is and Why Critics Object - Around Prague\nDate: 2026-12-27 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUh6YW5LaDVsZzg5VXZsSU9Jc0d4RWg5OTY3bFRhWGxpSzBYeGRBbHZpM0JmUFF5ZkNGZFFIR08zeDhDNHlNTEc1QzZ5OVpZYk1Jb0liVWNDcUkzLUg2THBaeXpMck5qTU4xZDd6R1ZJU2kwM2RvNk5vYjQ0RUZuWkRVakJhNkNYeFpkbG5oTGE2a0lfbkdkeUk3dVFudklQZmlDazRTbVRQc2poSjdBVnFjRzBlSGdnTFE?oc=5\n\n7. Ottawa Is Putting Up To $1.6 Billion Into Cohere And Critics Keep Asking The Same Question: What Exactly Does Canada Get Back? - www.mcgoo.com.au\nDate: 2026-12-27 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVlIyZVphQmZDUllha1JMem4yZ0Eza1ZpenpVemNsZXFkcDFmQnN2RXNwdVdqNFNSUnJKX1pqSS1sYUtOekVLU1g2WDNpbXl5V1lDeUJDNnlITmNQVzlfYTBGSDlJQmh2WlBnN3NlTHBBakU5dHc1cDZNTnlsTDN5VUtKTnlob1AySURlSU9kOHNjbEkxbDN2R2ZpTnlNcF9xMlkxczdzUlJLSmlqaVhEMHljd1dSRElvUzJGTnNiTWVZRHpobVNYSWNHUjVpa0VrUVJKQnJCODdiVTI5bjNobWRpVQ?oc=5\n\n8. Technology sovereignty: Why Canada is fighting for control of its digital future - Digital Journal\nDate: 2026-12-25 | Opportunity\nRelevance: 5/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDJBS3NnTWF6Z3FmSnpKYXBaaVNscEZWem93blczb21hSzBmbF85eWh3UHNfQW5EUUE0eFFXY3ZpRWt6bWhmTm5uS1ZTclRHOWhnTnhCNFdaMXdvTFFIX1hPOUUxWGh0bUdjNHp2czdLMVRpOWhYbGNkc2dlb1I5Y3ZseVFtb1ctTU1vTmF4RGYyOWhxR0JlVlhNRGw1NF9rTmprQmJyTWo3MTV4UzZDbGs2Qi1Sbm5BMDhN?oc=5\n\n9. Best AI Stocks to Buy in 2027: 10 Top Picks & How to Invest - The Motley Fool\nDate: 2027-01-01 | Opportunity\nRelevance: 4/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5\n\n10. Andhra Pradesh offers reserved NVIDIA H100 GPUs at ₹100 an hour - TechGig\nDate: 2027-01-01 | AI & Cloud\nRelevance: 4/5\nHeadline from a public RSS feed. Read the source for the reporting and context.\nPresales angle: Review the source and evaluate relevance to customer architecture or partner discussions; this item is not independently analyzed.\nSource: https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjNncExwTzlzOXBGNWNQb0dJU29LdllpYXNocGtEZnZTQ2lUdnRaVk9TRmxBVWthSGhlWEptbnZnOEpGUVhaWFliMDd2U2RNTkVwemUwWmpLcHZiUWVlRThCaHRDZGQ2TUZsU0FoUVlVSEs0eXhtZHBOQ2p4N0FPSFo0dGJaSVUxNnBlNFBjUWhOQW1sN3MxbFZJVXhIOHIzZWk1c1EtQzQ0SDN3dFplbkUyV0V4VmNKRGfSAb8BQVVfeXFMTklKVExCQnFBaW9JTmgwOWdNM2Y2UW5ZS3c2ZU05YjVXTzd0X2hua3A2anAtMHh4amRneXhsOGUxVTVXa1BVMkxCeEl3SlZNWGdKOE9obFNlamZyWDN1eFJCWDRHcnp0U3p1NUZTZE9SaFhVS0N5OC1ERTlXZXpGUll1TXBVeFZXSndxU3QzT0NVeXNhOFZwNTlsTlY4UVRMZ3BwbnhncDBQVXB4cFh5aWVxMU5mb0ZRcm53cmRIOVU?oc=5\n\nDISCOVERY QUESTIONS\nWhich upcoming virtualization renewals create a modernization opportunity?\nWhich AI workloads need private deployment, observability or runtime governance?\nWhich partners could help deliver a discovery workshop next week?\n\nEditorial note: selected public RSS headlines; original reporting and claims have not been independently verified."
 }
